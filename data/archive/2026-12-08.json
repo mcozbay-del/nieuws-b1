@@ -1,0 +1,3144 @@
+{
+ "generated": "2026-12-08T14:25:12+00:00",
+ "date": "2026-12-08",
+ "sources": [
+  {
+   "id": "nos",
+   "name": "NOS",
+   "cat": "nl",
+   "lean": "publieke omroep",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "nu",
+   "name": "NU.nl",
+   "cat": "nl",
+   "lean": "midden",
+   "default": true,
+   "ok": true,
+   "stories": 0
+  },
+  {
+   "id": "volkskrant",
+   "name": "de Volkskrant",
+   "cat": "nl",
+   "lean": "midden-links",
+   "default": true,
+   "ok": true,
+   "stories": 0
+  },
+  {
+   "id": "trouw",
+   "name": "Trouw",
+   "cat": "nl",
+   "lean": "midden-links",
+   "default": true,
+   "ok": true,
+   "stories": 0
+  },
+  {
+   "id": "parool",
+   "name": "Het Parool",
+   "cat": "nl",
+   "lean": "midden-links",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "joop",
+   "name": "Joop",
+   "cat": "nl",
+   "lean": "links",
+   "default": true,
+   "ok": false,
+   "stories": 0
+  },
+  {
+   "id": "nrc",
+   "name": "NRC",
+   "cat": "nl",
+   "lean": "midden (liberaal)",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "ad",
+   "name": "AD",
+   "cat": "nl",
+   "lean": "midden",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "telegraaf",
+   "name": "De Telegraaf",
+   "cat": "nl",
+   "lean": "midden-rechts",
+   "default": true,
+   "ok": true,
+   "stories": 1
+  },
+  {
+   "id": "tpo",
+   "name": "The Post Online",
+   "cat": "nl",
+   "lean": "rechts",
+   "default": false,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "nltimes",
+   "name": "NL Times",
+   "cat": "nl",
+   "lean": "midden (Engels)",
+   "default": false,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "bbc_tr",
+   "name": "BBC Türkçe",
+   "cat": "tr",
+   "lean": "internationaal",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "dw_tr",
+   "name": "DW Türkçe",
+   "cat": "tr",
+   "lean": "internationaal",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "guardian_tr",
+   "name": "The Guardian Turkey",
+   "cat": "tr",
+   "lean": "midden-links",
+   "default": true,
+   "ok": true,
+   "stories": 0
+  },
+  {
+   "id": "birgun",
+   "name": "BirGün",
+   "cat": "tr",
+   "lean": "links, oppositie",
+   "default": true,
+   "ok": false,
+   "stories": 0
+  },
+  {
+   "id": "cumhuriyet",
+   "name": "Cumhuriyet",
+   "cat": "tr",
+   "lean": "seculier, oppositie",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "bianet",
+   "name": "bianet",
+   "cat": "tr",
+   "lean": "onafhankelijk, links",
+   "default": true,
+   "ok": true,
+   "stories": 1
+  },
+  {
+   "id": "evrensel",
+   "name": "Evrensel",
+   "cat": "tr",
+   "lean": "links (socialistisch)",
+   "default": false,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "t24",
+   "name": "T24",
+   "cat": "tr",
+   "lean": "liberaal, oppositie",
+   "default": false,
+   "ok": false,
+   "stories": 0
+  },
+  {
+   "id": "turkishminute",
+   "name": "Turkish Minute",
+   "cat": "tr",
+   "lean": "oppositie (Engels)",
+   "default": false,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "dailysabah",
+   "name": "Daily Sabah",
+   "cat": "tr",
+   "lean": "regeringsgezind",
+   "default": false,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "google_tr",
+   "name": "Google Nieuws (Turkije)",
+   "cat": "tr",
+   "lean": "gemengd",
+   "default": false,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "nos_sport",
+   "name": "NOS Sport",
+   "cat": "sport",
+   "lean": "publieke omroep",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "nu_sport",
+   "name": "NU.nl Sport",
+   "cat": "sport",
+   "lean": "midden",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "google_spor",
+   "name": "Google Nieuws (Turkse sport)",
+   "cat": "sport",
+   "lean": "gemengd",
+   "default": true,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "bbc_football",
+   "name": "BBC Sport Football",
+   "cat": "sport",
+   "lean": "internationaal",
+   "default": false,
+   "ok": true,
+   "stories": 2
+  },
+  {
+   "id": "guardian_football",
+   "name": "The Guardian Football",
+   "cat": "sport",
+   "lean": "internationaal",
+   "default": false,
+   "ok": true,
+   "stories": 2
+  }
+ ],
+ "items": [
+  {
+   "id": "93b396f9fb",
+   "category": "nl",
+   "source_id": "nos",
+   "source": "NOS",
+   "lean": "publieke omroep",
+   "importance": 4,
+   "title": "Vier keer meer meldingen van fraude via e-mail en sms",
+   "text": "De Fraudehelpdesk kreeg dit jaar bijna vier keer zo veel meldingen binnen over valse e-mails en sms'jes. Het gaat om 22.539 meldingen tegenover 5925 vorig jaar. In maart waren er opvallend veel meldingen van phishing. Volgens de stichting komt dat door een groot datalek bij telecombedrijf Odido. Toen werden gegevens van miljoenen klanten gestolen. Cybercriminelen proberen mensen zo te misleiden om geld te stelen.",
+   "url": "https://nos.nl/l/2642727",
+   "image": "https://images.cdn.nos.nl/8/J/C/M/i/K/bMfCVbe2CeHBbQ7zSeP2eHMLsHZoaWC5Q8aYr6U/8x184x3984x2241-1024x576.webp",
+   "published": "2026-12-07T13:12:43+00:00",
+   "glossary": [
+    {
+     "word": "meldingen",
+     "forms": [
+      "meldingen"
+     ],
+     "lemma": "de melding",
+     "pos": "noun",
+     "en": "report / notification",
+     "example_nl": "De politie krijgt veel meldingen over de storm.",
+     "example_en": "The police receive many reports about the storm.",
+     "grammar": "De melding, plural is meldingen."
+    },
+    {
+     "word": "valse",
+     "forms": [
+      "valse"
+     ],
+     "lemma": "vals",
+     "pos": "adjective",
+     "en": "fake / false",
+     "example_nl": "Die e-mail van de bank is vals.",
+     "example_en": "That email from the bank is fake.",
+     "grammar": "Adjective before a de-word gets an -e: de valse e-mail."
+    },
+    {
+     "word": "datalek",
+     "forms": [
+      "datalek"
+     ],
+     "lemma": "het datalek",
+     "pos": "noun",
+     "en": "data leak",
+     "example_nl": "Door een datalek liggen wachtwoorden op straat.",
+     "example_en": "Due to a data leak, passwords are exposed.",
+     "grammar": "Het datalek, plural is datalekken."
+    },
+    {
+     "word": "stelen",
+     "forms": [
+      "stelen"
+     ],
+     "lemma": "stelen",
+     "pos": "verb",
+     "en": "to steal",
+     "example_nl": "Iemand heeft mijn fiets gestolen.",
+     "example_en": "Someone has stolen my bicycle.",
+     "grammar": "Stelen is an irregular verb: stelen - stal - gestolen."
+    },
+    {
+     "word": "misleiden",
+     "forms": [
+      "misleiden"
+     ],
+     "lemma": "misleiden",
+     "pos": "verb",
+     "en": "to mislead / deceive",
+     "example_nl": "Die advertentie probeert consumenten te misleiden.",
+     "example_en": "That advertisement tries to mislead consumers.",
+     "grammar": "Misleiden is a regular verb."
+    }
+   ]
+  },
+  {
+   "id": "8df8a88ea4",
+   "category": "nl",
+   "source_id": "nos",
+   "source": "NOS",
+   "lean": "publieke omroep",
+   "importance": 3,
+   "title": "ACM waarschuwt theaters voor verboden boycot over vrijkaarten",
+   "text": "De Autoriteit Consument en Markt waarschuwt theaterproducenten voor een gezamenlijke boycot. De brancheorganisatie dacht eerder aan een boycot vanwege gratis kinderkaartjes. Volgens de waakhond valt dit onder verboden samenwerking. Veel theaters geven kinderen gratis toegang via fondsen of bedrijven. Jonge bezoekers krijgen zo ongeacht hun achtergrond de kans op theater.",
+   "url": "https://nos.nl/l/2642724",
+   "image": "https://images.cdn.nos.nl/8/6/L/W/T/k/4adTrkF3uCiX7GFceKi7bnJcxvU7qRMZiSpZrLR/3x273x3536x1989-1024x576.webp",
+   "published": "2026-12-07T13:08:00+00:00",
+   "glossary": [
+    {
+     "word": "waarschuwt",
+     "forms": [
+      "waarschuwt"
+     ],
+     "lemma": "waarschuwen",
+     "pos": "verb",
+     "en": "to warn",
+     "example_nl": "De overheid waarschuwt voor gladheid op de weg.",
+     "example_en": "The government warns for slipperiness on the road.",
+     "grammar": "Present tense: ik waarschuw, jij waarschuwt, wij waarschuwen."
+    },
+    {
+     "word": "gezamenlijke",
+     "forms": [
+      "gezamenlijke"
+     ],
+     "lemma": "gezamenlijk",
+     "pos": "adjective",
+     "en": "joint / collective",
+     "example_nl": "Zij maken een gezamenlijk plan voor de wijk.",
+     "example_en": "They make a joint plan for the neighborhood.",
+     "grammar": "Adjective with het-word in definite form or plural gets -e: het gezamenlijke plan."
+    },
+    {
+     "word": "verboden",
+     "forms": [
+      "verboden"
+     ],
+     "lemma": "verboden",
+     "pos": "adjective",
+     "en": "forbidden / prohibited",
+     "example_nl": "Parkeren is hier ten strengste verboden.",
+     "example_en": "Parking is strictly prohibited here.",
+     "grammar": "Verb used as adjective: verbieden -> verboden."
+    },
+    {
+     "word": "toegang",
+     "forms": [
+      "toegang"
+     ],
+     "lemma": "de toegang",
+     "pos": "noun",
+     "en": "access / entry",
+     "example_nl": "Met dit ticket krijg je toegang tot het museum.",
+     "example_en": "With this ticket you get access to the museum.",
+     "grammar": "De toegang, usually used without plural."
+    },
+    {
+     "word": "achtergrond",
+     "forms": [
+      "achtergrond"
+     ],
+     "lemma": "de achtergrond",
+     "pos": "noun",
+     "en": "background",
+     "example_nl": "Iedereen is welkom, ongeacht achtergrond.",
+     "example_en": "Everyone is welcome, regardless of background.",
+     "grammar": "De achtergrond, plural is achtergronden."
+    }
+   ]
+  },
+  {
+   "id": "eb9dbc9d9a",
+   "category": "nl",
+   "source_id": "parool",
+   "source": "Het Parool",
+   "lean": "midden-links",
+   "importance": 3,
+   "title": "Nederlands vrouwenteam plaatst zich voor het WK voetbal",
+   "text": "De Nederlandse voetbalsters hebben zich geplaatst voor het WK voetbal. Ze speelden hun wedstrijd in een feestelijk stadion Galgenwaard in Utrecht. De speelsters en supporters vierden het succes na afloop uitgebreid. Het team is daardoor zeker van een ticket voor het grote toernooi.",
+   "url": "https://www.parool.nl/sport/oranje-voetbalsters-verzekeren-zich-in-feestende-galgenwaard-van-ticket-voor-wk-voetbal~bd48a053/",
+   "image": "https://image.parool.nl/281043374/feature-crop/320/320/afbeelding",
+   "published": "2026-12-05T18:58:30+00:00",
+   "glossary": [
+    {
+     "word": "voetbalsters",
+     "forms": [
+      "voetbalsters"
+     ],
+     "lemma": "de voetbalster",
+     "pos": "noun",
+     "en": "female soccer players",
+     "example_nl": "De voetbalsters trainen elke dag heel hard.",
+     "example_en": "The female soccer players train very hard every day.",
+     "grammar": "de-word, plural of de voetbalster (plural: voetbalsters)."
+    },
+    {
+     "word": "geplaatst",
+     "forms": [
+      "geplaatst"
+     ],
+     "lemma": "zich plaatsen",
+     "pos": "verb",
+     "en": "qualified",
+     "example_nl": "Het team heeft zich geplaatst voor het toernooi.",
+     "example_en": "The team has qualified for the tournament.",
+     "grammar": "Reflexive verb (zich plaatsen). Past participle with ge-: geplaatst."
+    },
+    {
+     "word": "feestelijk",
+     "forms": [
+      "feestelijk"
+     ],
+     "lemma": "feestelijk",
+     "pos": "adjective",
+     "en": "festive",
+     "example_nl": "We hadden een feestelijke avond met vrienden.",
+     "example_en": "We had a festive evening with friends.",
+     "grammar": "Adjective. Takes -e before de-words or plural nouns."
+    },
+    {
+     "word": "supporters",
+     "forms": [
+      "supporters"
+     ],
+     "lemma": "de supporter",
+     "pos": "noun",
+     "en": "supporters / fans",
+     "example_nl": "De supporters zongen voor hun club.",
+     "example_en": "The supporters sang for their club.",
+     "grammar": "de-word, plural of de supporter (plural: supporters)."
+    },
+    {
+     "word": "toernooi",
+     "forms": [
+      "toernooi"
+     ],
+     "lemma": "het toernooi",
+     "pos": "noun",
+     "en": "tournament",
+     "example_nl": "Mijn zoon doet mee aan een tennistoernooi.",
+     "example_en": "My son is participating in a tennis tournament.",
+     "grammar": "het-word, plural: de toernooien."
+    }
+   ]
+  },
+  {
+   "id": "d1fd99f770",
+   "category": "nl",
+   "source_id": "parool",
+   "source": "Het Parool",
+   "lean": "midden-links",
+   "importance": 2,
+   "title": "Persoon gewond na steekpartij in Amsterdam-Noord",
+   "text": "In de Van der Pekbuurt in Amsterdam-Noord is een steekpartij geweest. Daarbij is een persoon gewond geraakt. Het incident gebeurde op zaterdagavond. De politie heeft nog niet bekendgemaakt hoe het met het slachtoffer gaat. Ook is onduidelijk wat de oorzaak van de steekpartij was.",
+   "url": "https://www.parool.nl/amsterdam/gewonde-bij-steekpartij-in-van-der-pekbuurt-in-amsterdam-noord~b38b1175/",
+   "image": "https://image.parool.nl/211886442/feature-crop/320/320/afbeelding",
+   "published": "2026-12-05T20:13:00+00:00",
+   "glossary": [
+    {
+     "word": "steekpartij",
+     "forms": [
+      "steekpartij"
+     ],
+     "lemma": "de steekpartij",
+     "pos": "noun",
+     "en": "stabbing incident",
+     "example_nl": "De politie onderzoekt een steekpartij in de stad.",
+     "example_en": "The police are investigating a stabbing incident in the city.",
+     "grammar": "de-word, plural: de steekpartijen."
+    },
+    {
+     "word": "gewond",
+     "forms": [
+      "gewond"
+     ],
+     "lemma": "gewond",
+     "pos": "adjective",
+     "en": "injured",
+     "example_nl": "De gewonde man werd naar het ziekenhuis gebracht.",
+     "example_en": "The injured man was taken to the hospital.",
+     "grammar": "Adjective, used predicate or attributively (gewonde)."
+    },
+    {
+     "word": "geraakt",
+     "forms": [
+      "geraakt"
+     ],
+     "lemma": "raken",
+     "pos": "verb",
+     "en": "got / became",
+     "example_nl": "Hij is helaas gewond geraakt bij een ongeluk.",
+     "example_en": "He unfortunately got injured in an accident.",
+     "grammar": "Irregular verb: raken - raakte - geraakt. Often combined with adjectives like gewond."
+    },
+    {
+     "word": "bekendgemaakt",
+     "forms": [
+      "bekendgemaakt"
+     ],
+     "lemma": "bekendmaken",
+     "pos": "verb",
+     "en": "announced / made public",
+     "example_nl": "De burgemeester heeft het nieuws pas later bekendgemaakt.",
+     "example_en": "The mayor only announced the news later.",
+     "grammar": "Separable verb: bekendmaken. Past participle: bekendgemaakt."
+    },
+    {
+     "word": "oorzaak",
+     "forms": [
+      "oorzaak"
+     ],
+     "lemma": "de oorzaak",
+     "pos": "noun",
+     "en": "cause / reason",
+     "example_nl": "Wat is de oorzaak van dit probleem?",
+     "example_en": "What is the cause of this problem?",
+     "grammar": "de-word, plural: de oorzaken."
+    }
+   ]
+  },
+  {
+   "id": "3ba80fe4df",
+   "category": "nl",
+   "source_id": "nrc",
+   "source": "NRC",
+   "lean": "midden (liberaal)",
+   "importance": 3,
+   "title": "Nederlandse defensiebedrijven willen samenwerken met Oekraïne",
+   "text": "Nederlandse bedrijven in de defensie willen graag samenwerken met wapenbouwers uit Oekraïne. Deze Oekraïense bedrijven maken innovatieve wapens voor de oorlog. Maar de regering in Kyiv stelt strenge eisen aan deze samenwerking. Kyiv geeft de kostbare technologie niet zomaar aan andere landen. Ook de Europese bondgenoten van Oekraïne hebben inmiddels een eigen agenda.",
+   "url": "https://www.nrc.nl/nieuws/2026/12/06/europese-defensie-industrie-wil-oekraine-bijstaan-bij-onbemande-oorlog-maar-kyiv-geeft-kostbare-technologie-niet-zomaar-prijs-de-samenwerking-vordert-veel-langzamer-dan-de-milit-a4942697",
+   "image": "https://images.nrc.nl/pBGCMtcKzKrOocCX0mxpw_53_vE=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/03121522/061226BUI_2038529984_Defensiesamenwerking04.jpg",
+   "published": "2026-12-06T11:01:00+00:00",
+   "glossary": [
+    {
+     "word": "defensiebedrijven",
+     "forms": [
+      "defensiebedrijven"
+     ],
+     "lemma": "het defensiebedrijf",
+     "pos": "noun",
+     "en": "defense companies",
+     "example_nl": "De defensiebedrijven maken nieuwe spullen voor het leger.",
+     "example_en": "The defense companies make new equipment for the army.",
+     "grammar": "het-word, compound of defensie + bedrijf, plural: defensiebedrijven."
+    },
+    {
+     "word": "wapenbouwers",
+     "forms": [
+      "wapenbouwers"
+     ],
+     "lemma": "de wapenbouwer",
+     "pos": "noun",
+     "en": "arms manufacturers",
+     "example_nl": "De wapenbouwers praten met de overheid.",
+     "example_en": "The arms manufacturers are talking to the government.",
+     "grammar": "de-word, plural of de wapenbouwer."
+    },
+    {
+     "word": "innovatieve",
+     "forms": [
+      "innovatieve"
+     ],
+     "lemma": "innovatief",
+     "pos": "adjective",
+     "en": "innovative",
+     "example_nl": "Het bedrijf heeft een innovatieve oplossing bedacht.",
+     "example_en": "The company came up with an innovative solution.",
+     "grammar": "Adjective. Add -e before de-words or plural nouns."
+    },
+    {
+     "word": "strenge",
+     "forms": [
+      "strenge"
+     ],
+     "lemma": "streng",
+     "pos": "adjective",
+     "en": "strict",
+     "example_nl": "De school heeft strenge regels voor telefoons.",
+     "example_en": "The school has strict rules for phones.",
+     "grammar": "Adjective. Inflected form is strenge."
+    },
+    {
+     "word": "bondgenoten",
+     "forms": [
+      "bondgenoten"
+     ],
+     "lemma": "de bondgenoot",
+     "pos": "noun",
+     "en": "allies",
+     "example_nl": "De twee landen zijn al jaren belangrijke bondgenoten.",
+     "example_en": "The two countries have been important allies for years.",
+     "grammar": "de-word, plural of de bondgenoot (plural: bondgenoten). font"
+    }
+   ]
+  },
+  {
+   "id": "04e163fec4",
+   "category": "nl",
+   "source_id": "nrc",
+   "source": "NRC",
+   "lean": "midden (liberaal)",
+   "importance": 3,
+   "title": "Populair consumentenprogramma Kassa stopt na 37 jaar",
+   "text": "Het bekende tv-programma Kassa is gestopt. Zaterdag was de laatste uitzending van het populaire programma op televisie. Kassa was 37 jaar lang te zien op tv. Het was een van de weinige programma's waar consumenten hun recht konden halen. In de laatste uitzending keken de makers kort terug op de geschiedenis van het programma vanaf 1989.",
+   "url": "https://www.nrc.nl/nieuws/2026/12/06/een-van-de-weinige-programmas-waar-je-als-consument-je-recht-kon-halen-kassa-is-niet-meer-op-tv-a4943115",
+   "image": "https://images.nrc.nl/o423p__0nLX_e1ezwvlxyeX9R8w=/1280x/filters:no_upscale()/s3/static.nrc.nl/wp-content/uploads/2026/12/06093952/061226BUI_2039488600_1.jpg",
+   "published": "2026-12-06T08:41:41+00:00",
+   "glossary": [
+    {
+     "word": "gestopt",
+     "forms": [
+      "gestopt"
+     ],
+     "lemma": "stoppen",
+     "pos": "verb",
+     "en": "stopped / ended",
+     "example_nl": "De bus is bij de halte gestopt.",
+     "example_en": "The bus stopped at the stop.",
+     "grammar": "Regular verb: stoppen - stopte - gestopt. Uses zijn or hebben."
+    },
+    {
+     "word": "uitzending",
+     "forms": [
+      "uitzending"
+     ],
+     "lemma": "de uitzending",
+     "pos": "noun",
+     "en": "broadcast / episode",
+     "example_nl": "Heb jij de uitzending van gisteren gezien?",
+     "example_en": "Did you watch yesterday's broadcast?",
+     "grammar": "de-word, plural: de uitzendingen."
+    },
+    {
+     "word": "consumenten",
+     "forms": [
+      "consumenten"
+     ],
+     "lemma": "de consument",
+     "pos": "noun",
+     "en": "consumers",
+     "example_nl": "De consumenten willen eerlijke prijzen in de winkel.",
+     "example_en": "Consumers want fair prices in the shop.",
+     "grammar": "de-word, plural of de consument."
+    },
+    {
+     "word": "recht",
+     "forms": [
+      "recht"
+     ],
+     "lemma": "het recht",
+     "pos": "noun",
+     "en": "rights / justice",
+     "example_nl": "Iedereen heeft recht op een veilige werkplek.",
+     "example_en": "Everyone has the right to a safe workplace.",
+     "grammar": "het-word, plural: de rechten."
+    },
+    {
+     "word": "geschiedenis",
+     "forms": [
+      "geschiedenis"
+     ],
+     "lemma": "de geschiedenis",
+     "pos": "noun",
+     "en": "history",
+     "example_nl": "Ik vind de geschiedenis van Amsterdam heel interessant.",
+     "example_en": "I find the history of Amsterdam very interesting.",
+     "grammar": "de-word, usually uncountable, plural: de geschiedenissen."
+    }
+   ]
+  },
+  {
+   "id": "3cc632d16c",
+   "category": "nl",
+   "source_id": "ad",
+   "source": "AD",
+   "lean": "midden",
+   "importance": 4,
+   "title": "Steeds meer vrouwen vallen uit op hun werk",
+   "text": "Steeds meer vrouwen kunnen niet meer werken door psychische problemen. Dat blijkt uit nieuwe cijfers van het UWV. Vrouwen moeten volgens experts vaak te veel dingen tegelijk doen. Zij combineren werk met zorgtaken en krijgen daardoor bijvoorbeeld te weinig slaap. Deskundigen vinden dat werkgevers meer rekening moeten houden met de situatie van jonge moeders.",
+   "url": "https://www.ad.nl/binnenland/van-burn-out-tot-scheiding-wat-er-schuilgaat-achter-de-toenemende-psychische-uitval-bij-vrouwen~af5cc276/",
+   "image": "https://images.ad.nl/MmVlMDJhMWFkZmYzOGYzZTA2MjYvZGlvLzI4MDk3MzcwNi9maXQtd2lkdGgvNDAw/print-2a-jonge-vrouwen-vallen-uit-josselin-gordijn-emma-thies",
+   "published": "2026-12-06T10:30:00+00:00",
+   "glossary": [
+    {
+     "word": "psychische",
+     "forms": [
+      "psychische"
+     ],
+     "lemma": "psychisch",
+     "pos": "adjective",
+     "en": "psychological / mental",
+     "example_nl": "Hij zoekt hulp voor psychische klachten.",
+     "example_en": "He is seeking help for mental health complaints.",
+     "grammar": "Adjective. Inflected form is psychische."
+    },
+    {
+     "word": "cijfers",
+     "forms": [
+      "cijfers"
+     ],
+     "lemma": "het cijfer",
+     "pos": "noun",
+     "en": "figures / statistics",
+     "example_nl": "De cijfers laten zien dat de economie groeit.",
+     "example_en": "The figures show that the economy is growing.",
+     "grammar": "het-word, plural of het cijfer."
+    },
+    {
+     "word": "tegelijk",
+     "forms": [
+      "tegelijk"
+     ],
+     "lemma": "tegelijk",
+     "pos": "adverb",
+     "en": "at the same time",
+     "example_nl": "Je kunt niet twee dingen tegelijk doen.",
+     "example_en": "You cannot do two things at the same time.",
+     "grammar": "Adverb, stays unchanged."
+    },
+    {
+     "word": "zorgtaken",
+     "forms": [
+      "zorgtaken"
+     ],
+     "lemma": "de zorgtaak",
+     "pos": "noun",
+     "en": "care duties",
+     "example_nl": "Verdeel de zorgtaken eerlijk thuis.",
+     "example_en": "Divide the care duties fairly at home.",
+     "grammar": "de-word, plural of de zorgtaak."
+    },
+    {
+     "word": "werkgevers",
+     "forms": [
+      "werkgevers"
+     ],
+     "lemma": "de werkgever",
+     "pos": "noun",
+     "en": "employers",
+     "example_nl": "Goede werkgevers zorgen goed voor hun personeel.",
+     "example_en": "Good employers take good care of their staff.",
+     "grammar": "de-word, plural of de werkgever."
+    }
+   ]
+  },
+  {
+   "id": "97b1595381",
+   "category": "nl",
+   "source_id": "ad",
+   "source": "AD",
+   "lean": "midden",
+   "importance": 3,
+   "title": "Nederlands cruiseschip vastgelopen in de Amazone",
+   "text": "Het cruiseschip De Volendam van de Holland America Line is vastgelopen op een zandbank. Het ongeluk gebeurde in de Amazone-rivier in Brazilië. Sleepboten proberen het Nederlandse schip al uren los te trekken, maar dat is nog niet gelukt. Aan boord van het schip zijn ook Nederlandse passagiers. Zij delen berichten over de situatie op sociale media.",
+   "url": "https://www.ad.nl/buitenland/nederlands-cruiseschip-vastgelopen-op-zandbank-in-amazone-reddingspoging-sleepboten-mislukt~a8e6ac62/",
+   "image": "https://images.ad.nl/NDkwNTVmMTVjNDVlZTA2YjgzMWYvZGlvLzI4MTA2NTMwOS9maXQtd2lkdGgvNDAw/sleepboten-proberen-cruiseschip-de-volendam-van-de-zandbank-in-de-amazone-rivier-te-trekken-c-roel-dijkstra-vlaardingen-vietnam-halong-bay-cruiseschip-ms-volendam-holland-america-line",
+   "published": "2026-12-06T11:34:48+00:00",
+   "glossary": [
+    {
+     "word": "cruiseschip",
+     "forms": [
+      "cruiseschip"
+     ],
+     "lemma": "het cruiseschip",
+     "pos": "noun",
+     "en": "cruise ship",
+     "example_nl": "Er ligt een groot cruiseschip in de haven.",
+     "example_en": "There is a large cruise ship in the harbor.",
+     "grammar": "het-word, plural: de cruiseschepen."
+    },
+    {
+     "word": "vastgelopen",
+     "forms": [
+      "vastgelopen"
+     ],
+     "lemma": "vastlopen",
+     "pos": "verb",
+     "en": "run aground / stuck",
+     "example_nl": "De boot is vastgelopen in het zand.",
+     "example_en": "The boat ran aground in the sand.",
+     "grammar": "Separable verb: vastlopen - liep vast - vastgelopen. Uses zijn."
+    },
+    {
+     "word": "zandbank",
+     "forms": [
+      "zandbank"
+     ],
+     "lemma": "de zandbank",
+     "pos": "noun",
+     "en": "sandbank",
+     "example_nl": "Het schip kon niet verder door de zandbank.",
+     "example_en": "The ship could not go further because of the sandbank.",
+     "grammar": "de-word, plural: de zandbanken."
+    },
+    {
+     "word": "sleepboten",
+     "forms": [
+      "sleepboten"
+     ],
+     "lemma": "de sleepboot",
+     "pos": "noun",
+     "en": "tugboats",
+     "example_nl": "De sleepboten hielpen het grote schip naar de haven.",
+     "example_en": "The tugboats helped the large ship to the harbor.",
+     "grammar": "de-word, plural of de sleepboot."
+    },
+    {
+     "word": "passagiers",
+     "forms": [
+      "passagiers"
+     ],
+     "lemma": "de passagier",
+     "pos": "noun",
+     "en": "passengers",
+     "example_nl": "Alle passagiers moeten nu instappen.",
+     "example_en": "All passengers must board now.",
+     "grammar": "de-word, plural of de passagier."
+    }
+   ]
+  },
+  {
+   "id": "dbbbf510af",
+   "category": "nl",
+   "source_id": "telegraaf",
+   "source": "De Telegraaf",
+   "lean": "midden-rechts",
+   "importance": 2,
+   "title": "Voetbalwedstrijd ADO Den Haag afgelast door virus",
+   "text": "De voetbalwedstrijd tussen ADO Den Haag en Excelsior gaat zondag niet door. De wedstrijd in de Eredivisie zou om 16.45 uur beginnen. De reden voor de afgelasting is een besmettelijke virusuitbraak bij de bezoekende club Excelsior. Het is nog niet bekend wanneer de wedstrijd wel gespeeld zal worden.",
+   "url": "https://www.telegraaf.nl/sport/voetbal/ado-den-haag-tegen-excelsior-afgelast-wegens-virusuitbraak-bij-bezoekers/165615870.html",
+   "image": "https://prod-img.telegraaf.nl/public/sport/8fx02s-nlb-210966819.jpg/alternates/BASE_SIXTEEN_NINE/NLB-210966819.jpg",
+   "published": "2026-12-06T11:40:55+00:00",
+   "glossary": [
+    {
+     "word": "afgelast",
+     "forms": [
+      "afgelast"
+     ],
+     "lemma": "afgelasten",
+     "pos": "verb",
+     "en": "canceled",
+     "example_nl": "Het concert werd helaas afgelast wegens regen.",
+     "example_en": "The concert was unfortunately canceled due to rain.",
+     "grammar": "Regular verb: afgelasten - gelaste af - afgelast."
+    },
+    {
+     "word": "eredivisie",
+     "forms": [
+      "eredivisie"
+     ],
+     "lemma": "de Eredivisie",
+     "pos": "noun",
+     "en": "highest Dutch soccer league",
+     "example_nl": "Mijn favoriete club speelt dit jaar in de Eredivisie.",
+     "example_en": "My favorite club is playing in the Eredivisie this year.",
+     "grammar": "de-word, proper noun, written with capital letter."
+    },
+    {
+     "word": "reden",
+     "forms": [
+      "reden"
+     ],
+     "lemma": "de reden",
+     "pos": "noun",
+     "en": "reason",
+     "example_nl": "Wat is de reden van je te laat komen?",
+     "example_en": "What is the reason for your being late?",
+     "grammar": "de-word, plural: de redenen."
+    },
+    {
+     "word": "afgelasting",
+     "forms": [
+      "afgelasting"
+     ],
+     "lemma": "de afgelasting",
+     "pos": "noun",
+     "en": "cancellation",
+     "example_nl": "De afgelasting van de race was een grote teleurstelling.",
+     "example_en": "The cancellation of the race was a big disappointment.",
+     "grammar": "de-word, plural: de afgelastingen."
+    },
+    {
+     "word": "besmettelijke",
+     "forms": [
+      "besmettelijke"
+     ],
+     "lemma": "besmettelijk",
+     "pos": "adjective",
+     "en": "contagious",
+     "example_nl": "Griep is een besmettelijke ziekte.",
+     "example_en": "Flu is a contagious illness.",
+     "grammar": "Adjective. Takes -e before de-words or plural nouns."
+    }
+   ]
+  },
+  {
+   "id": "c195a7658d",
+   "category": "nl",
+   "source_id": "tpo",
+   "source": "The Post Online",
+   "lean": "rechts",
+   "importance": 3,
+   "title": "Lokale overheden willen dat het Rijk pfas-vervuiling aanpakt",
+   "text": "Gemeenten, provincies en waterschappen willen dat het Rijk de regie neemt over de aanpak van pfas-vervuiling. Dat zegt de pfas-coördinator samen met de Vereniging van Nederlandse Gemeenten. Op dit moment ontbreekt volgens hen een centrale sturing bij dit probleem. Daarom vragen de lokale overheden om duidelijke leiding vanuit de landelijke politiek. Zij vinden dat het Rijk verantwoordelijk is voor de landelijke aanpak van de vervuiling.",
+   "url": "https://tpo.nl/2026/12/08/decentrale-overheden-eisen-landelijke-pfas-regie/",
+   "image": "https://tpo.nl/wp-content/uploads/2026/12/pfas-aanpak-gemeenten-waterschappen.jpg",
+   "published": "2026-12-08T12:19:11+00:00",
+   "glossary": [
+    {
+     "word": "regie",
+     "forms": [
+      "regie"
+     ],
+     "lemma": "de regie",
+     "pos": "noun",
+     "en": "control / direction",
+     "example_nl": "De directeur heeft de regie over het nieuwe project.",
+     "example_en": "The director is in control of the new project.",
+     "grammar": "Noun: de-word, singular. Plural is rarely used."
+    },
+    {
+     "word": "aanpak",
+     "forms": [
+      "aanpak"
+     ],
+     "lemma": "de aanpak",
+     "pos": "noun",
+     "en": "approach",
+     "example_nl": "Deze nieuwe aanpak van de leraar werkt erg goed.",
+     "example_en": "This new approach of the teacher works very well.",
+     "grammar": "Noun: de-word. Plural: de aanpakken."
+    },
+    {
+     "word": "vervuiling",
+     "forms": [
+      "vervuiling"
+     ],
+     "lemma": "de vervuiling",
+     "pos": "noun",
+     "en": "pollution",
+     "example_nl": "De fabriek veroorzaakt veel vervuiling in de rivier.",
+     "example_en": "The factory causes a lot of pollution in the river.",
+     "grammar": "Noun: de-word. Usually uncountable."
+    },
+    {
+     "word": "ontbreekt",
+     "forms": [
+      "ontbreekt"
+     ],
+     "lemma": "ontbreken",
+     "pos": "verb",
+     "en": "is missing / is lacking",
+     "example_nl": "Er ontbreekt een belangrijk onderdeel in de doos.",
+     "example_en": "An important part is missing in the box.",
+     "grammar": "Inseparable verb. Present: ontbreekt. Past participle: ontbroken."
+    },
+    {
+     "word": "landelijke",
+     "forms": [
+      "landelijke"
+     ],
+     "lemma": "landelijk",
+     "pos": "adj",
+     "en": "national / nationwide",
+     "example_nl": "De krant schreef over het landelijke nieuws.",
+     "example_en": "The newspaper wrote about the national news.",
+     "grammar": "Adjective: gets an -e ending before de-words or plural nouns."
+    }
+   ]
+  },
+  {
+   "id": "94702234e6",
+   "category": "nl",
+   "source_id": "tpo",
+   "source": "The Post Online",
+   "lean": "rechts",
+   "importance": 3,
+   "title": "Werkgevers willen werkverkeer in 2035 volledig uitstootvrij maken",
+   "text": "Tientallen grote werkgevers in Nederland willen het werkverkeer schoner maken. Zij zijn aangesloten bij de Coalitie Anders Reizen. Dinsdag is deze coalitie gestart met een nieuw programma van vijf jaar. Het doel is dat al het woon-werkverkeer in 2035 geen schadelijke stoffen meer uitstoot. Bedrijven gaan hun werknemers helpen om duurzamer te reizen. Zo willen de werkgevers de uitstoot van het verkeer snel verminderen.",
+   "url": "https://tpo.nl/2026/12/08/werkgevers-doorbraakprogramma-uitstootvrij-woon-werkverkeer/",
+   "image": "https://tpo.nl/wp-content/uploads/2026/12/werkgevers-woon-werkverkeer-verduurzamen.jpg",
+   "published": "2026-12-08T12:21:00+00:00",
+   "glossary": [
+    {
+     "word": "werkgevers",
+     "forms": [
+      "werkgevers"
+     ],
+     "lemma": "de werkgever",
+     "pos": "noun",
+     "en": "employers",
+     "example_nl": "Goede werkgevers zorgen goed voor hun personeel.",
+     "example_en": "Good employers take good care of their staff.",
+     "grammar": "Noun: de-word. Plural adds -s: de werkgevers."
+    },
+    {
+     "word": "woon-werkverkeer",
+     "forms": [
+      "woon-werkverkeer"
+     ],
+     "lemma": "het woon-werkverkeer",
+     "pos": "noun",
+     "en": "commuting",
+     "example_nl": "Veel mensen gebruiken de trein voor hun woon-werkverkeer.",
+     "example_en": "Many people use the train for their commute.",
+     "grammar": "Compound noun: het-word. Uncountable."
+    },
+    {
+     "word": "uitstoot",
+     "forms": [
+      "uitstoot"
+     ],
+     "lemma": "uitstoten",
+     "pos": "verb",
+     "en": "emits",
+     "example_nl": "De oude auto stoot veel vuile gassen uit.",
+     "example_en": "The old car emits a lot of dirty gases.",
+     "grammar": "Separable verb: uitstoten. Third person present: stoot ... uit."
+    },
+    {
+     "word": "duurzamer",
+     "forms": [
+      "duurzamer"
+     ],
+     "lemma": "duurzaam",
+     "pos": "adj",
+     "en": "more sustainable",
+     "example_nl": "Fietsen is duurzamer dan met de auto rijden.",
+     "example_en": "Cycling is more sustainable than driving a car.",
+     "grammar": "Comparative form of 'duurzaam', formed by adding -er."
+    },
+    {
+     "word": "verminderen",
+     "forms": [
+      "verminderen"
+     ],
+     "lemma": "verminderen",
+     "pos": "verb",
+     "en": "to reduce",
+     "example_nl": "We moeten ons energieverbruik snel verminderen.",
+     "example_en": "We need to reduce our energy consumption quickly.",
+     "grammar": "Regular verb. Infinitive: verminderen."
+    }
+   ]
+  },
+  {
+   "id": "4bd70a8bdc",
+   "category": "nl",
+   "source_id": "nltimes",
+   "source": "NL Times",
+   "lean": "midden (Engels)",
+   "importance": 3,
+   "title": "Nieuw waterstoflek in de haven van Rotterdam veroorzaakt gewonde",
+   "text": "In de haven van Rotterdam is opnieuw een waterstoflek ontstaan. Het incident gebeurde bij de Esso-raffinaderij aan de Botlekweg. Volgens de hulpdiensten is er bij het lek één persoon gewond geraakt. Het is al het tweede waterstoflek in de regio binnen 48 uur. De nieuwszender RTL heeft de meldingen van de hulpdiensten later bevestigd. De autoriteiten onderzoeken het voorval.",
+   "url": "https://nltimes.nl/2026/12/08/second-hydrogen-leak-48-hours-injures-one-rotterdam-port",
+   "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-12/building-plant-tanks-pipes-chemical-Depositphotos_219202022_XL.jpg?h=3e43625b",
+   "published": null,
+   "glossary": [
+    {
+     "word": "waterstoflek",
+     "forms": [
+      "waterstoflek"
+     ],
+     "lemma": "het waterstoflek",
+     "pos": "noun",
+     "en": "hydrogen leak",
+     "example_nl": "De brandweer kwam snel voor het waterstoflek.",
+     "example_en": "The fire department arrived quickly for the hydrogen leak.",
+     "grammar": "Compound noun: het-word. Plural: de waterstoflekken."
+    },
+    {
+     "word": "ontstaan",
+     "forms": [
+      "ontstaan"
+     ],
+     "lemma": "ontstaan",
+     "pos": "verb",
+     "en": "arisen / occurred",
+     "example_nl": "Er is gisteravond een probleem ontstaan.",
+     "example_en": "A problem arose yesterday evening.",
+     "grammar": "Inseparable verb. Perfect tense uses 'zijn': is ontstaan."
+    },
+    {
+     "word": "raffinaderij",
+     "forms": [
+      "raffinaderij"
+     ],
+     "lemma": "de raffinaderij",
+     "pos": "noun",
+     "en": "refinery",
+     "example_nl": "De grote raffinaderij staat dicht bij het water.",
+     "example_en": "The large refinery is located near the water.",
+     "grammar": "Noun: de-word. Plural: de raffinaderijen."
+    },
+    {
+     "word": "hulpdiensten",
+     "forms": [
+      "hulpdiensten"
+     ],
+     "lemma": "de hulpdienst",
+     "pos": "noun",
+     "en": "emergency services",
+     "example_nl": "De hulpdiensten waren snel ter plaatse.",
+     "example_en": "The emergency services were quickly on the scene.",
+     "grammar": "Noun: de-word. Plural: de hulpdiensten."
+    },
+    {
+     "word": "bevestigd",
+     "forms": [
+      "bevestigd"
+     ],
+     "lemma": "bevestigen",
+     "pos": "verb",
+     "en": "confirmed",
+     "example_nl": "De politie heeft de details van het ongeluk bevestigd.",
+     "example_en": "The police confirmed the details of the accident.",
+     "grammar": "Regular verb. Past participle: heeft bevestigd."
+    }
+   ]
+  },
+  {
+   "id": "0e777a684d",
+   "category": "nl",
+   "source_id": "nltimes",
+   "source": "NL Times",
+   "lean": "midden (Engels)",
+   "importance": 3,
+   "title": "Kamermeerderheid wil personeelskorting in winkels en horeca behouden",
+   "text": "Een meerderheid in de Kamer wil dat een speciale korting voor personeel blijft bestaan. Het kabinet wilde de belastingvrije korting voor medewerkers in winkels en horeca afschaffen. Deze regeling bestaat al erg lang en geeft werknemers voordeel op producten van hun werkgever. Een groot deel van de politici is het niet eens met het plan van het kabinet. Zij vragen de regering om het besluit terug te draaien.",
+   "url": "https://nltimes.nl/2026/12/08/senate-majority-moves-keep-staff-shopping-discount-cabinet-wants-scrap",
+   "image": "https://nltimes.nl/sites/nltimes.nl/files/styles/news_article_full_desktop_2x/public/2026-12/woman-shopper-looking-tag-choosing-Depositphotos_448233298_XL.jpg?h=06b408a9",
+   "published": null,
+   "glossary": [
+    {
+     "word": "meerderheid",
+     "forms": [
+      "meerderheid"
+     ],
+     "lemma": "de meerderheid",
+     "pos": "noun",
+     "en": "majority",
+     "example_nl": "De meerderheid van de stemmen was voor het plan.",
+     "example_en": "The majority of the votes was in favor of the plan.",
+     "grammar": "Noun: de-word. Plural: de meerderheden."
+    },
+    {
+     "word": "afschaffen",
+     "forms": [
+      "afschaffen"
+     ],
+     "lemma": "afschaffen",
+     "pos": "verb",
+     "en": "to abolish / scrap",
+     "example_nl": "De regering wil deze oude regel afschaffen.",
+     "example_en": "The government wants to scrap this old rule.",
+     "grammar": "Separable verb: afschaffen."
+    },
+    {
+     "word": "regeling",
+     "forms": [
+      "regeling"
+     ],
+     "lemma": "de regeling",
+     "pos": "noun",
+     "en": "scheme / arrangement",
+     "example_nl": "De nieuwe regeling geldt voor alle werknemers.",
+     "example_en": "The new arrangement applies to all employees.",
+     "grammar": "Noun: de-word. Plural: de regelingen."
+    },
+    {
+     "word": "voordeel",
+     "forms": [
+      "voordeel"
+     ],
+     "lemma": "het voordeel",
+     "pos": "noun",
+     "en": "advantage / benefit",
+     "example_nl": "Het grootste voordeel van deze kaart is de korting.",
+     "example_en": "The main advantage of this card is the discount.",
+     "grammar": "Noun: het-word. Plural: de voordelen."
+    },
+    {
+     "word": "terug te draaien",
+     "forms": [
+      "terug te draaien"
+     ],
+     "lemma": "terugdraaien",
+     "pos": "verb",
+     "en": "to reverse",
+     "example_nl": "Het is moeilijk om die beslissing terug te draaien.",
+     "example_en": "It is difficult to reverse that decision.",
+     "grammar": "Separable verb: terugdraaien. Used here with 'te': terug te draaien."
+    }
+   ]
+  },
+  {
+   "id": "ca7c340b19",
+   "category": "tr",
+   "source_id": "bbc_tr",
+   "source": "BBC Türkçe",
+   "lean": "internationaal",
+   "importance": 4,
+   "title": "Elfjarst Nederlands meisje sterft op zee bij Engeland",
+   "text": "Een elfjarst Turks meisje is omgekomen op de Manş-zee. Zij wilde met een kleine boot naar Engeland reizen. De Britse politie meldt dat ook twee mannen zijn gestorven. Veel mensen proberen zo via Frankrijk het land te bereiken. Dit gebeurt vaak in gevaarlijke boten.",
+   "url": "https://www.bbc.com/turkce/articles/c6x29rq4pnl1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2645/live/1ffccef0-f0b3-11f1-a018-a520eb14a056.jpg",
+   "published": "2026-12-06T11:38:57+00:00",
+   "glossary": [
+    {
+     "word": "omgekomen",
+     "forms": [
+      "omgekomen",
+      "omkomt"
+     ],
+     "lemma": "omkomen",
+     "pos": "verb",
+     "en": "to perish, to die",
+     "example_nl": "Tijdens de storm zijn twee zeilers omgekomen.",
+     "example_en": "Two sailors perished during the storm.",
+     "grammar": "Inseparable verb. Perfect tense uses zijn: is omgekomen."
+    },
+    {
+     "word": "boot",
+     "forms": [
+      "boot",
+      "boten"
+     ],
+     "lemma": "de boot",
+     "pos": "noun",
+     "en": "boat",
+     "example_nl": "We varen met een kleine boot naar het eiland.",
+     "example_en": "We are sailing to the island with a small boat.",
+     "grammar": "De-word. Plural takes -en."
+    },
+    {
+     "word": "reizen",
+     "forms": [
+      "reizen",
+      "reist"
+     ],
+     "lemma": "reizen",
+     "pos": "verb",
+     "en": "to travel",
+     "example_nl": "Zij reizen volgende week naar Spanje.",
+     "example_en": "They are traveling to Spain next week.",
+     "grammar": "Regular verb."
+    },
+    {
+     "word": "gevaarlijke",
+     "forms": [
+      "gevaarlijke"
+     ],
+     "lemma": "gevaarlijk",
+     "pos": "adjective",
+     "en": "dangerous",
+     "example_nl": "Dat oude gebouw is heel gevaarlijk.",
+     "example_en": "That old building is very dangerous.",
+     "grammar": "Adjective before a de-word takes an -e: de gevaarlijke straat."
+    },
+    {
+     "word": "bereiken",
+     "forms": [
+      "bereiken",
+      "bereikt"
+     ],
+     "lemma": "bereiken",
+     "pos": "verb",
+     "en": "to reach",
+     "example_nl": "Wij bereiken de top van de berg na vier uur lopen.",
+     "example_en": "We reach the top of the mountain after walking for four hours.",
+     "grammar": "Inseparable verb."
+    }
+   ]
+  },
+  {
+   "id": "1c340157e1",
+   "category": "tr",
+   "source_id": "bbc_tr",
+   "source": "BBC Türkçe",
+   "lean": "internationaal",
+   "importance": 4,
+   "title": "Kiezers in Noord-Cyprus stemmen bij nieuwe verkiezingen",
+   "text": "Mensen in het noorden van Cyprus stemmen vandaag voor een nieuw parlement. Ook zijn er lokale verkiezingen. Kiezers gaan daarvoor naar de stembus. Experts en politici praten over deze belangrijke dag. De resultaten tonen de toekomst van het gebied.",
+   "url": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5a6/live/0b104ea0-f03f-11f1-a9ad-2958cc9e1ac3.jpg",
+   "published": "2026-12-06T08:04:39+00:00",
+   "glossary": [
+    {
+     "word": "stemmen",
+     "forms": [
+      "stemmen",
+      "stemt"
+     ],
+     "lemma": "stemmen",
+     "pos": "verb",
+     "en": "to vote",
+     "example_nl": "Alle burgers mogen vandaag stemmen.",
+     "example_en": "All citizens are allowed to vote today.",
+     "grammar": "Regular verb."
+    },
+    {
+     "word": "parlement",
+     "forms": [
+      "parlement",
+      "parlementen"
+     ],
+     "lemma": "het parlement",
+     "pos": "noun",
+     "en": "parliament",
+     "example_nl": ". Het parlement kiest een nieuwe wet.",
+     "example_en": ". The parliament chooses a new law.",
+     "grammar": "Het-word. Plural takes -en."
+    },
+    {
+     "word": "stembus",
+     "forms": [
+      "stembus",
+      "stembussen"
+     ],
+     "lemma": "de stembus",
+     "pos": "noun",
+     "en": "ballot box",
+     "example_nl": "De kiezer stopt zijn brief in de stembus.",
+     "example_en": "The voter puts his letter in the ballot box.",
+     "grammar": "De-word. Plural takes -sen."
+    },
+    {
+     "word": "experts",
+     "forms": [
+      "experts"
+     ],
+     "lemma": "de expert",
+     "pos": "noun",
+     "en": "expert",
+     "example_nl": "Experts onderzoeken het oude schilderij.",
+     "example_en": "Experts investigate the old painting.",
+     "grammar": "De-word. Plural takes -s."
+    },
+    {
+     "word": "toekomst",
+     "forms": [
+      "toekomst"
+     ],
+     "lemma": "de toekomst",
+     "pos": "noun",
+     "en": "future",
+     "example_nl": "Wat brengt de toekomst voor ons land?",
+     "example_en": "What does the future bring for our country?",
+     "grammar": "De-word. Usually used without plural."
+    }
+   ]
+  },
+  {
+   "id": "a6e240bcae",
+   "category": "tr",
+   "source_id": "dw_tr",
+   "source": "DW Türkçe",
+   "lean": "internationaal",
+   "importance": 4,
+   "title": "Noord-Cyprus houdt verkiezingen na grote problemen",
+   "text": "In Noord-Cyprus stemmen mensen vandaag opnieuw voor het parlement. Eerder koos het volk al een nieuwe president. Volgens de media gaan de verkiezingen vooral over slechte besturen en corruptie. Het is nog onbekend welke partij de macht krijgt.",
+   "url": "https://www.dw.com/tr/kuzey-kıbrıs-ta-seçim-günü-oy-kullanma-işlemi-sürüyor/a-80134506?maca=tur-rss-tur-all-1495-xml-mrss",
+   "image": null,
+   "published": "2026-12-06T09:52:00+00:00",
+   "glossary": [
+    {
+     "word": "opnieuw",
+     "forms": [
+      "opnieuw"
+     ],
+     "lemma": "opnieuw",
+     "pos": "adverb",
+     "en": "again",
+     "example_nl": "Zij proberen het examen opnieuw te halen.",
+     "example_en": "They try to pass the exam again.",
+     "grammar": "Adverb of time/manner."
+    },
+    {
+     "word": "volk",
+     "forms": [
+      "volk",
+      "volkeren"
+     ],
+     "lemma": "het volk",
+     "pos": "noun",
+     "en": "people, nation",
+     "example_nl": "Het hele volk viert feest op straat.",
+     "example_en": "The entire people celebrates on the street.",
+     "grammar": "Het-word. Plural can be volkeren."
+    },
+    {
+     "word": "corruptie",
+     "forms": [
+      "corruptie"
+     ],
+     "lemma": "de corruptie",
+     "pos": "noun",
+     "en": "corruption",
+     "example_nl": "De overheid vecht tegen corruptie in het land.",
+     "example_en": "The government fights against corruption in the country.",
+     "grammar": "De-word. Abstract noun without common plural."
+    },
+    {
+     "word": "onbekend",
+     "forms": [
+      "onbekend"
+     ],
+     "lemma": "onbekend",
+     "pos": "adjective",
+     "en": "unknown",
+     "example_nl": "De oorzaak van de brand is nog onbekend.",
+     "example_en": "The cause of the fire is still unknown.",
+     "grammar": "Opposite of bekend."
+    },
+    {
+     "word": "macht",
+     "forms": [
+      "macht",
+      "machten"
+     ],
+     "lemma": "de macht",
+     "pos": "noun",
+     "en": "power",
+     "example_nl": "De nieuwe minister krijgt veel macht.",
+     "example_en": "The new minister gets a lot of power.",
+     "grammar": "De-word. Plural takes -en."
+    }
+   ]
+  },
+  {
+   "id": "488ce94f6f",
+   "category": "tr",
+   "source_id": "dw_tr",
+   "source": "DW Türkçe",
+   "lean": "internationaal",
+   "importance": 3,
+   "title": "Hof vindt vrijspraak in zaak over liftongeluk goed",
+   "text": "Een rechtbank in Turkije vindt de vrijspraak voor vijf ambtenaren juist. Zij moesten uitleg geven over de dood van student Zeren Ertaş. Zij stierf in een kapotte lift van een studentenhuis in Aydın. De rechter zegt dat de beslissing volgens de wet is.",
+   "url": "https://www.dw.com/tr/zeren-ertaş-ın-ölümü-kamu-görevlilerinin-beraati-hukuka-uygun-bulundu/a-80150298?maca=tur-rss-tur-all-1495-xml-mrss",
+   "image": null,
+   "published": "2026-12-05T14:59:00+00:00",
+   "glossary": [
+    {
+     "word": "vrijspraak",
+     "forms": [
+      "vrijspraak"
+     ],
+     "lemma": "de vrijspraak",
+     "pos": "noun",
+     "en": "acquittal",
+     "example_nl": "De rechter geeft de man een volledige vrijspraak.",
+     "example_en": "The judge gives the man a full acquittal.",
+     "grammar": "De-word. Abstract noun."
+    },
+    {
+     "word": "ambtenaren",
+     "forms": [
+      "ambtenaren"
+     ],
+     "lemma": "de ambtenaar",
+     "pos": "noun",
+     "en": "civil servant",
+     "example_nl": "De ambtenaren werken op het gemeentehuis.",
+     "example_en": "The civil servants work at the town hall.",
+     "grammar": "De-word. Plural changes root vowel: ambtenaar -> ambtenaren."
+    },
+    {
+     "word": "dood",
+     "forms": [
+      "dood",
+      "doden"
+     ],
+     "lemma": "de dood",
+     "pos": "noun",
+     "en": "death",
+     "example_nl": "De politie onderzoekt de dood van de oude vrouw.",
+     "example_en": "The police investigates the death of the old woman.",
+     "grammar": "De-word."
+    },
+    {
+     "word": "kapotte",
+     "forms": [
+      "kapotte"
+     ],
+     "lemma": "kapot",
+     "pos": "adjective",
+     "en": "broken",
+     "example_nl": "Mijn fiets is kapot, ik moet hem maken.",
+     "example_en": "My bicycle is broken, I have to fix it.",
+     "grammar": "Adjective before de-word takes -e: de kapotte stoel."
+    },
+    {
+     "word": "rechter",
+     "forms": [
+      "rechter",
+      "rechters"
+     ],
+     "lemma": "de rechter",
+     "pos": "noun",
+     "en": "judge",
+     "example_nl": ". De rechter luistert naar beide partijen.",
+     "example_en": ". The judge listens to both parties.",
+     "grammar": "De-word. Plural takes -s."
+    }
+   ]
+  },
+  {
+   "id": "e6f51c26b9",
+   "category": "tr",
+   "source_id": "cumhuriyet",
+   "source": "Cumhuriyet",
+   "lean": "seculier, oppositie",
+   "importance": 3,
+   "title": "Advocaten klagen rechters aan in zaak Osman Kavala",
+   "text": "De advocaten van Osman Kavala starten een klacht tegen de rechters. De rechtbank weigert hem vrij te laten, ondanks een uitspraak van het Europees Hof. De advocaten vragen nu ook het ministerie van Justitie om hulp. Zij willen dat de beslissing verandert.",
+   "url": "https://www.cumhuriyet.com.tr/turkiye/osman-kavala-davasinda-yeni-gelisme-mahkeme-heyeti-icin-hsk-ye-suc-duyurusunda-bulunuldu-2562454",
+   "image": "https://media.cumhuriyet.com.tr/Archive/19ed148d-aa2c-4e08-95a4-6acf17e37758.jpg",
+   "published": "2026-12-06T11:45:00+00:00",
+   "glossary": [
+    {
+     "word": "advocaten",
+     "forms": [
+      "advocaten"
+     ],
+     "lemma": "de advocaat",
+     "pos": "noun",
+     "en": "lawyer",
+     "example_nl": "De advocaat helpt de man in de rechtbank.",
+     "example_en": "The lawyer helps the man in court.",
+     "grammar": "De-word. Plural changes root vowel: advocaat -> advocaten."
+    },
+    {
+     "word": "klacht",
+     "forms": [
+      "klacht",
+      "klachten"
+     ],
+     "lemma": "de klacht",
+     "pos": "noun",
+     "en": "complaint",
+     "example_nl": "Veel klanten hebben een klacht over de rekening.",
+     "example_en": "Many customers have a complaint about the bill.",
+     "grammar": "De-word. Plural takes -en."
+    },
+    {
+     "word": "weigert",
+     "forms": [
+      "weigert",
+      "weigeren"
+     ],
+     "lemma": "weigeren",
+     "pos": "verb",
+     "en": "to refuse",
+     "example_nl": "De jongen weigert zijn groenten te eten.",
+     "example_en": "The boy refuses to eat his vegetables.",
+     "grammar": "Regular verb."
+    },
+    {
+     "word": "uitspraak",
+     "forms": [
+      "uitspraak",
+      "uitspraken"
+     ],
+     "lemma": "de uitspraak",
+     "pos": "noun",
+     "en": "ruling, pronunciation",
+     "example_nl": "De rechter doet morgen een uitspraak.",
+     "example_en": "The judge makes a ruling tomorrow.",
+     "grammar": "De-word. Plural takes -en."
+    },
+    {
+     "word": "hulp",
+     "forms": [
+      "hulp"
+     ],
+     "lemma": "de hulp",
+     "pos": "noun",
+     "en": "help",
+     "example_nl": "Kan ik jouw hulp krijgen bij deze zware taak?",
+     "example_en": "Can I get your help with this heavy task?",
+     "grammar": "De-word. Usually no plural."
+    }
+   ]
+  },
+  {
+   "id": "d8d035e0f3",
+   "category": "tr",
+   "source_id": "cumhuriyet",
+   "source": "Cumhuriyet",
+   "lean": "seculier, oppositie",
+   "importance": 3,
+   "title": "Interpol zoekt verdwenen Turkse man in Spanje",
+   "text": "Een Turkse man genaamd Mustafa Elçi is al sinds 26 november weg in Barcelona. De Turkse overheid zegt dat de Spaanse politie een speciale groep start. Ook Interpol helpt mee met zoeken in Schengen-landen. Er is nog geen spoor van de man.",
+   "url": "https://www.cumhuriyet.com.tr/turkiye/ispanya-da-kaybolan-turk-vatandasi-icin-interpol-devrede-2562455",
+   "image": "https://media.cumhuriyet.com.tr/Archive/f7f94ea3-daef-4aec-ad5d-39f9fe8e0904.jpg",
+   "published": "2026-12-06T11:45:00+00:00",
+   "glossary": [
+    {
+     "word": "verdwenen",
+     "forms": [
+      "verdwenen"
+     ],
+     "lemma": "verdwijnen",
+     "pos": "verb",
+     "en": "disappeared",
+     "example_nl": "De kat is al twee dagen verdwenen.",
+     "example_en": "The cat has been disappeared for two days already.",
+     "grammar": "Past participle of verdwijnen. Auxiliaries: zijn."
+    },
+    {
+     "word": "overheid",
+     "forms": [
+      "overheid",
+      "overheden"
+     ],
+     "lemma": "de overheid",
+     "pos": "noun",
+     "en": "government",
+     "example_nl": "De overheid maakt nieuwe regels voor auto's.",
+     "example_en": "The government makes new rules for cars.",
+     "grammar": "De-word. Plural takes -en."
+    },
+    {
+     "word": "speciale",
+     "forms": [
+      "speciale"
+     ],
+     "lemma": "speciaal",
+     "pos": "adjective",
+     "en": "special",
+     "example_nl": "Wij eten vandaag een speciaal gerecht.",
+     "example_en": "Today we are eating a special dish.",
+     "grammar": "Adjective before de-word takes -e: de speciale gast."
+    },
+    {
+     "word": "zoeken",
+     "forms": [
+      "zoeken",
+      "zocht"
+     ],
+     "lemma": "zoeken",
+     "pos": "verb",
+     "en": "to search",
+     "example_nl": "Politieagenten zoeken naar de verloren tas.",
+     "example_en": "Police officers search for the lost bag.",
+     "grammar": "Regular past tense: zocht, gezocht."
+    },
+    {
+     "word": "spoor",
+     "forms": [
+      "spoor",
+      "sporen"
+     ],
+     "lemma": "het spoor",
+     "pos": "noun",
+     "en": "trace, track",
+     "example_nl": "De politie vindt geen spoor van de dief.",
+     "example_en": "The police finds no trace of the thief.",
+     "grammar": "Het-word. Plural takes -en."
+    }
+   ]
+  },
+  {
+   "id": "caf4fa3259",
+   "category": "tr",
+   "source_id": "bianet",
+   "source": "bianet",
+   "lean": "onafhankelijk, links",
+   "importance": 3,
+   "title": "Grote voedselleveranciers in Turkije onderzocht om prijzen",
+   "text": "Autoriteiten in Turkije zijn een onderzoek gestart naar grote voedselbedrijven. Veel mensen klagen al lang over de hoge prijzen in winkels. Er is een groot verschil tussen de prijs bij boeren en in de supermarkt. Veel bazen van bedrijven zitten vast voor het proces.",
+   "url": "https://bianet.org/haber/turkeys-major-produce-suppliers-face-charges-in-price-manipulation-probe-326064",
+   "image": "https://static.bianet.org/haber/2024/05/06/chpden-tarimda-calisan-kadinlarin-sgk-primlerinin-devlet-tarafindan-karsilanmasi-icin-yasa-teklifi.jpg",
+   "published": "2026-12-04T14:33:00+00:00",
+   "glossary": [
+    {
+     "word": "voedselleveranciers",
+     "forms": [
+      "voedselleveranciers"
+     ],
+     "lemma": "de voedselleverancier",
+     "pos": "noun",
+     "en": "food supplier",
+     "example_nl": "Grote voedselleveranciers bezorgen goederen aan winkels.",
+     "example_en": "Large food suppliers deliver goods to shops.",
+     "grammar": "De-word. Plural takes -s."
+    },
+    {
+     "word": "onderzoek",
+     "forms": [
+      "onderzoek",
+      "onderzoeken"
+     ],
+     "lemma": "het onderzoek",
+     "pos": "noun",
+     "en": "investigation",
+     "example_nl": "Het politiebureau start een onderzoek naar de diefstal.",
+     "example_en": "The police station starts an investigation into the theft.",
+     "grammar": "Het-word. Plural takes -en."
+    },
+    {
+     "word": "verschil",
+     "forms": [
+      "verschil",
+      "verschillen"
+     ],
+     "lemma": "het verschil",
+     "pos": "noun",
+     "en": "difference",
+     "example_nl": "Er is een groot verschil tussen deze twee auto's.",
+     "example_en": "There is a big difference between these two cars.",
+     "grammar": "Het-word. Plural takes -en."
+    },
+    {
+     "word": "boeren",
+     "forms": [
+      "boeren"
+     ],
+     "lemma": "de boer",
+     "pos": "noun",
+     "en": "farmer",
+     "example_nl": "De boeren werken hard op het land.",
+     "example_en": "The farmers work hard on the land.",
+     "grammar": "De-word. Plural takes -en."
+    },
+    {
+     "word": "proces",
+     "forms": [
+      "proces"
+     ],
+     "lemma": "het proces",
+     "pos": "noun",
+     "en": "trial, process",
+     "example_nl": "Het juridische proces duurt al maanden.",
+     "example_en": "The legal trial has already lasted for months.",
+     "grammar": "Het-word. Plural takes -sen."
+    }
+   ]
+  },
+  {
+   "id": "3cffc823c4",
+   "category": "tr",
+   "source_id": "evrensel",
+   "source": "Evrensel",
+   "lean": "links (socialistisch)",
+   "importance": 4,
+   "title": "Turkse werkgevers stellen 30 procent meer minimumloon voor",
+   "text": "De commissie voor het minimumloon komt op 9 december voor het eerst bijeen in Turkije. Tijdens deze vergaderingen praten vertegenwoordigers over de lonen van miljoenen werknemers. Werkgeversorganisatie ASKON heeft nu een eerste voorstel bekendgemaakt. Voorzitter Orhan Aydın stelt voor om het minimumloon met 30 procent te verhogen. Dat is het eerste concrete cijfer van de werkgevers voor de officiële onderhandelingen. De komende weken moeten laten zien of de vakbonden akkoord gaan met dit percentage.",
+   "url": "https://www.evrensel.net/haber/6012729/asgari-ucret-icin-patronlardan-ilk-rakam-askon-yuzde-30-dedi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/350279.jpg",
+   "published": "2026-12-06T11:30:00+00:00",
+   "glossary": [
+    {
+     "word": "vergaderingen",
+     "forms": [
+      "vergaderingen"
+     ],
+     "lemma": "de vergadering",
+     "pos": "noun",
+     "en": "meetings",
+     "example_nl": "De vergadering duurt twee uur.",
+     "example_en": "The meeting lasts two hours.",
+     "grammar": "de-word, plural: vergaderingen"
+    },
+    {
+     "word": "vertegenwoordigers",
+     "forms": [
+      "vertegenwoordigers"
+     ],
+     "lemma": "de vertegenwoordiger",
+     "pos": "noun",
+     "en": "representatives",
+     "example_nl": "De vertegenwoordigers praten met de directie.",
+     "example_en": "The representatives are talking to the management.",
+     "grammar": "de-word, plural: vertegenwoordigers"
+    },
+    {
+     "word": "voorstel",
+     "forms": [
+      "voorstel"
+     ],
+     "lemma": "het voorstel",
+     "pos": "noun",
+     "en": "proposal",
+     "example_nl": "Zij heeft een goed voorstel gedaan.",
+     "example_en": "She made a good proposal.",
+     "grammar": "het-word, plural: voorstellen"
+    },
+    {
+     "word": "verhogen",
+     "forms": [
+      "verhogen"
+     ],
+     "lemma": "verhogen",
+     "pos": "verb",
+     "en": "to increase / to raise",
+     "example_nl": "Het bedrijf wil de prijzen verhogen.",
+     "example_en": "The company wants to raise prices.",
+     "grammar": "regular verb: verhoogde, heeft verhoogd"
+    },
+    {
+     "word": "onderhandelingen",
+     "forms": [
+      "onderhandelingen"
+     ],
+     "lemma": "de onderhandeling",
+     "pos": "noun",
+     "en": "negotiations",
+     "example_nl": "De onderhandelingen tussen de partijen duren lang.",
+     "example_en": "The negotiations between the parties are taking long.",
+     "grammar": "de-word, plural: onderhandelingen"
+    }
+   ]
+  },
+  {
+   "id": "f112a6c1ad",
+   "category": "tr",
+   "source_id": "evrensel",
+   "source": "Evrensel",
+   "lean": "links (socialistisch)",
+   "importance": 4,
+   "title": "Turkse beurs verliest 40 procent van haar waarde",
+   "text": "De totale marktwaarde van bedrijven op de beurs van Istanbul is flink gedaald. In april 2026 was de beurs nog 504 miljard dollar waard. Op 4 december was de totale waarde gezakt naar 303,9 miljard dollar. Dit is een verlies van 40 procent in acht maanden tijd. Parlementslid Gökan Zeybek van de Nieuwe Partij stelt de regering verantwoordelijk voor het verlies. Volgens hem komt de daling door problemen rondom een beleggingsfonds.",
+   "url": "https://www.evrensel.net/haber/6012728/fon-vurgunu-borsa-istanbul-u-eritti-8-aylik-deger-kaybi-yuzde-40?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+   "image": "https://www.evrensel.net/images/1280/upload/dosya/363437.jpg",
+   "published": "2026-12-06T11:11:00+00:00",
+   "glossary": [
+    {
+     "word": "marktwaarde",
+     "forms": [
+      "marktwaarde"
+     ],
+     "lemma": "de marktwaarde",
+     "pos": "noun",
+     "en": "market value",
+     "example_nl": "De marktwaarde van het huis is erg hoog.",
+     "example_en": "The market value of the house is very high.",
+     "grammar": "de-word, plural: marktwaarden / marktwaardes"
+    },
+    {
+     "word": "gedaald",
+     "forms": [
+      "gedaald"
+     ],
+     "lemma": "dalen",
+     "pos": "verb",
+     "en": "dropped / fallen",
+     "example_nl": "De temperaturen zijn deze week gedaald.",
+     "example_en": "Temperatures have dropped this week.",
+     "grammar": "regular verb: daalde, is gedaald"
+    },
+    {
+     "word": "verlies",
+     "forms": [
+      "verlies"
+     ],
+     "lemma": "het verlies",
+     "pos": "noun",
+     "en": "loss",
+     "example_nl": "Het verlies van de wedstrijd was erg jammer.",
+     "example_en": "The loss of the match was a great pity.",
+     "grammar": "het-word, plural: verliezen"
+    },
+    {
+     "word": "verantwoordelijk",
+     "forms": [
+      "verantwoordelijk"
+     ],
+     "lemma": "verantwoordelijk",
+     "pos": "adj",
+     "en": "responsible",
+     "example_nl": "Hij is verantwoordelijk voor deze taak.",
+     "example_en": "He is responsible for this task.",
+     "grammar": "adjective, can take + voor"
+    },
+    {
+     "word": "beleggingsfonds",
+     "forms": [
+      "beleggingsfonds"
+     ],
+     "lemma": "het beleggingsfonds",
+     "pos": "noun",
+     "en": "investment fund",
+     "example_nl": "Mijn vader heeft geld in een beleggingsfonds gestoken.",
+     "example_en": "My father put money into an investment fund.",
+     "grammar": "het-word, plural: beleggingsfondsen"
+    }
+   ]
+  },
+  {
+   "id": "18bca9c7f4",
+   "category": "tr",
+   "source_id": "turkishminute",
+   "source": "Turkish Minute",
+   "lean": "oppositie (Engels)",
+   "importance": 4,
+   "title": "Oud-burgemeester van İzmir Tunç Soyer vrijgelaten uit gevangenis",
+   "text": "De voormalige burgemeester van İzmir, Tunç Soyer, is vrijgelaten uit de gevangenis. Soyer zat al 17 maanden vast in voorarrest vanwege beschuldigingen van corruptie. De zaak gaat over mogelijke problemen bij gemeentelijke woningbouwprojecten in Turkije. Een rechtbank in İzmir besloot om Soyer en dertien andere verdachten vrij te laten. De openbaar aanklager wilde de verdachten langer vasthouden, maar de rechter wees dat verzoek af. De veertien verdachten mogen de rest van hun rechtszaak nu in vrijheid afwachten.",
+   "url": "https://turkishminute.com/2026/12/05/turkey-releases-former-izmir-mayor-tunc-soyer-after-17-months-in-prison/",
+   "image": "https://www.turkishminute.com/wp-content/uploads/2023/11/tunc-soyer.jpg",
+   "published": "2026-12-05T13:17:34+00:00",
+   "glossary": [
+    {
+     "word": "voorarrest",
+     "forms": [
+      "voorarrest"
+     ],
+     "lemma": "het voorarrest",
+     "pos": "noun",
+     "en": "pretrial detention",
+     "example_nl": "De verdachte zat drie maanden in voorarrest.",
+     "example_en": "The suspect was in pretrial detention for three months.",
+     "grammar": "het-word, no plural"
+    },
+    {
+     "word": "beschuldigingen",
+     "forms": [
+      "beschuldigingen"
+     ],
+     "lemma": "de beschuldiging",
+     "pos": "noun",
+     "en": "allegations / accusations",
+     "example_nl": "De krant schreef over ernstige beschuldigingen.",
+     "example_en": "The newspaper wrote about serious allegations.",
+     "grammar": "de-word, plural: beschuldigingen"
+    },
+    {
+     "word": "corruptie",
+     "forms": [
+      "corruptie"
+     ],
+     "lemma": "de corruptie",
+     "pos": "noun",
+     "en": "corruption",
+     "example_nl": "De politie doet onderzoek naar corruptie.",
+     "example_en": "The police are investigating corruption.",
+     "grammar": "de-word, uncountable"
+    },
+    {
+     "word": "verdachten",
+     "forms": [
+      "verdachten"
+     ],
+     "lemma": "de verdachte",
+     "pos": "noun",
+     "en": "suspects / defendants",
+     "example_nl": "De verdachten moeten volgende week naar de rechtbank.",
+     "example_en": "The suspects must go to court next week.",
+     "grammar": "de-word, plural: verdachten"
+    },
+    {
+     "word": "aanklager",
+     "forms": [
+      "aanklager"
+     ],
+     "lemma": "de openbaar aanklager",
+     "pos": "noun",
+     "en": "prosecutor",
+     "example_nl": "De openbaar aanklager eist een zware straf.",
+     "example_en": "The public prosecutor demands a harsh sentence.",
+     "grammar": "de-word, plural: openbaar aanklagers"
+    }
+   ]
+  },
+  {
+   "id": "1464c392cd",
+   "category": "tr",
+   "source_id": "turkishminute",
+   "source": "Turkish Minute",
+   "lean": "oppositie (Engels)",
+   "importance": 3,
+   "title": "Turkse regeringspartij trekt wetsvoorstel over fondsbeheerders in",
+   "text": "De Turkse regeringspartij AKP heeft een omstreden wetsvoorstel ingetrokken. Het voorstel moest ambtenaren en banken beschermen die werken aan de afhandeling van beleggingsfondsen. Zij zouden met de wet geen juridische aansprakelijkheid dragen voor hun werk. De oppositie in het parlement maakte groot bezwaar tegen dit plan. Na de protesten diende de AKP zelf een voorstel in om het artikel te schrappen. Het parlement stemde in met het verwijderen van de regel uit het wetsvoorstel.",
+   "url": "https://turkishminute.com/2026/12/04/turkeys-ruling-party-drops-immunity-plan-for-fund-liquidators/",
+   "image": "https://www.turkishminute.com/wp-content/uploads/2024/11/AFP__20231211__347H4GD__v1__Preview__TurkeyPoliticsBudget.jpg",
+   "published": "2026-12-04T14:33:58+00:00",
+   "glossary": [
+    {
+     "word": "wetsvoorstel",
+     "forms": [
+      "wetsvoorstel"
+     ],
+     "lemma": "het wetsvoorstel",
+     "pos": "noun",
+     "en": "bill / proposed law",
+     "example_nl": "Het parlement bespreekt een nieuw wetsvoorstel.",
+     "example_en": "Parliament is discussing a new bill.",
+     "grammar": "het-word, plural: wetsvoorstellen"
+    },
+    {
+     "word": "ingetrokken",
+     "forms": [
+      "ingetrokken"
+     ],
+     "lemma": "intrekken",
+     "pos": "verb",
+     "en": "withdrawn / retracted",
+     "example_nl": "De minister heeft zijn besluit ingetrokken.",
+     "example_en": "The minister withdrew his decision.",
+     "grammar": "separable verb: trok in, heeft ingetrokken"
+    },
+    {
+     "word": "ambtenaren",
+     "forms": [
+      "ambtenaren"
+     ],
+     "lemma": "de ambtenaar",
+     "pos": "noun",
+     "en": "civil servants / officials",
+     "example_nl": "Er werken duizenden ambtenaren bij de gemeente.",
+     "example_en": "Thousands of civil servants work for the municipality.",
+     "grammar": "de-word, plural: ambtenaren"
+    },
+    {
+     "word": "aansprakelijkheid",
+     "forms": [
+      "aansprakelijkheid"
+     ],
+     "lemma": "de aansprakelijkheid",
+     "pos": "noun",
+     "en": "liability",
+     "example_nl": "Het bedrijf ontkent elke aansprakelijkheid.",
+     "example_en": "The company denies any liability.",
+     "grammar": "de-word, no plural"
+    },
+    {
+     "word": "bezwaar",
+     "forms": [
+      "bezwaar"
+     ],
+     "lemma": "het bezwaar",
+     "pos": "noun",
+     "en": "objection",
+     "example_nl": "Ik heb geen bezwaar tegen het nieuwe plan.",
+     "example_en": "I have no objection to the new plan.",
+     "grammar": "het-word, plural: bezwaren"
+    }
+   ]
+  },
+  {
+   "id": "829b058707",
+   "category": "tr",
+   "source_id": "dailysabah",
+   "source": "Daily Sabah",
+   "lean": "regeringsgezind",
+   "importance": 2,
+   "title": "Turkije geeft digitale les aan ouderen boven 65 jaar",
+   "text": "Turkije is in Ankara gestart met een nieuw educatief programma voor senioren. Het project richt zich op mensen van 65 jaar en ouder. Deelnemers leren hoe zij digitale vaardigheden kunnen verbeteren in het dagelijks leven. Het doel is om het gebruik van online diensten voor ouderen makkelijker te maken. Ook wil de overheid hiermee de ongelijkheid bij de toegang tot internet verkleinen. De cursussen moeten oudere burgers helpen om zelfstandig te blijven op het internet.",
+   "url": "https://www.dailysabah.com/turkiye/turkiye-strengthens-digital-literacy-among-people-over-65/news",
+   "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/06/473522.jpg",
+   "published": "2026-12-06T10:33:00+00:00",
+   "glossary": [
+    {
+     "word": "educatief",
+     "forms": [
+      "educatief"
+     ],
+     "lemma": "educatief",
+     "pos": "adj",
+     "en": "educational",
+     "example_nl": "Dit is een educatief spel voor kinderen.",
+     "example_en": "This is an educational game for children.",
+     "grammar": "adjective: educatief / educatieve"
+    },
+    {
+     "word": "senioren",
+     "forms": [
+      "senioren"
+     ],
+     "lemma": "de senior",
+     "pos": "noun",
+     "en": "senior citizens / elderly",
+     "example_nl": "De senioren maken samen een wandeling.",
+     "example_en": "The seniors are taking a walk together.",
+     "grammar": "de-word, plural: senioren"
+    },
+    {
+     "word": "vaardigheden",
+     "forms": [
+      "vaardigheden"
+     ],
+     "lemma": "de vaardigheid",
+     "pos": "noun",
+     "en": "skills",
+     "example_nl": "Hij wil zijn digitale vaardigheden verbeteren.",
+     "example_en": "He wants to improve his digital skills.",
+     "grammar": "de-word, plural: vaardigheden"
+    },
+    {
+     "word": "ongelijkheid",
+     "forms": [
+      "ongelijkheid"
+     ],
+     "lemma": "de ongelijkheid",
+     "pos": "noun",
+     "en": "inequality",
+     "example_nl": "De overheid wil ongelijkheid in het onderwijs bestrijden.",
+     "example_en": "The government wants to fight inequality in education.",
+     "grammar": "de-word, plural: ongelijkheden"
+    },
+    {
+     "word": "toegang",
+     "forms": [
+      "toegang"
+     ],
+     "lemma": "de toegang",
+     "pos": "noun",
+     "en": "access",
+     "example_nl": "Niet iedereen heeft toegang tot internet.",
+     "example_en": "Not everyone has access to the internet.",
+     "grammar": "de-word, no plural"
+    }
+   ]
+  },
+  {
+   "id": "849bd8abeb",
+   "category": "tr",
+   "source_id": "dailysabah",
+   "source": "Daily Sabah",
+   "lean": "regeringsgezind",
+   "importance": 2,
+   "title": "Eerste sneeuw valt in delen van de Turkse stad Istanbul",
+   "text": "In verschillende districten van de Turkse stad Istanbul is op zondagmiddag de eerste sneeuw gevallen. Daardoor raakten meerdere delen van deze grote stad al snel bedekt onder een witte laag. De temperaturen in de regio daalden flink tot vlak bij het vriespunt. Deze plotselinge verandering van het weer kwam exact overeen met de eerdere weersverwachting. De Turkse staatsdienst voor meteorologie had de daling van de temperatuur en de sneeuwval immers al voorspeld.",
+   "url": "https://www.dailysabah.com/turkiye/istanbul/snow-covers-parts-of-istanbul-as-temperatures-approach-freezing",
+   "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/06/473519.jpg",
+   "published": "2026-12-06T08:41:00+00:00",
+   "glossary": [
+    {
+     "word": "districten",
+     "forms": [
+      "districten"
+     ],
+     "lemma": "het district",
+     "pos": "noun",
+     "en": "districts",
+     "example_nl": "De stad is verdeeld in vijf districten.",
+     "example_en": "The city is divided into five districts.",
+     "grammar": "het-word, plural: districten"
+    },
+    {
+     "word": "bedekt",
+     "forms": [
+      "bedekt"
+     ],
+     "lemma": "bedekken",
+     "pos": "verb",
+     "en": "covered",
+     "example_nl": "De straten waren bedekt met sneeuw.",
+     "example_en": "The streets were covered with snow.",
+     "grammar": "regular verb: bedekte, heeft bedekt"
+    },
+    {
+     "word": "temperatuur",
+     "forms": [
+      "temperatuur"
+     ],
+     "lemma": "de temperatuur",
+     "pos": "noun",
+     "en": "temperature",
+     "example_nl": "De temperatuur daalt vanavond tot onder nul.",
+     "example_en": "The temperature is dropping below zero tonight.",
+     "grammar": "de-word, plural: temperaturen"
+    },
+    {
+     "word": "weersverwachting",
+     "forms": [
+      "weersverwachting"
+     ],
+     "lemma": "de weersverwachting",
+     "pos": "noun",
+     "en": "weather forecast",
+     "example_nl": "Volgens de weersverwachting gaat het morgen regenen.",
+     "example_en": "According to the weather forecast it will rain tomorrow.",
+     "grammar": "de-word, plural: weersverwachtingen"
+    },
+    {
+     "word": "voorspeld",
+     "forms": [
+      "voorspeld"
+     ],
+     "lemma": "voorspellen",
+     "pos": "verb",
+     "en": "predicted / forecast",
+     "example_nl": "De weerman heeft storm voorspeld.",
+     "example_en": "The weatherman predicted a storm.",
+     "grammar": "regular verb: voorspelde, heeft voorspeld"
+    }
+   ]
+  },
+  {
+   "id": "c89b622931",
+   "category": "tr",
+   "source_id": "google_tr",
+   "source": "Google Nieuws (Turkije)",
+   "lean": "gemengd",
+   "importance": 3,
+   "title": "Israëlische media waarschuwen voor Turkse aankoop van F-35",
+   "text": "Israëlische media waarschuwen voor de mogelijke aankoop van F-35-gevechtsvliegtuigen door Turkije. Volgens de media kan de aanschaf van deze gevechtsvliegtuigen de Israëlische macht in de lucht verminderen. De overname van de vliegtuigen door Turkije ligt daardoor heel gevoelig in de regio. Het bericht over de waarschuwing werd verspreid door ssbulten. Israëlische media maken zich zorgen over de balans in de Luchtmacht.",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkYxeDNiaXBYdGpYWU4tT1B2SlBwU1dvNjd2X1dFc3puaWhNWjJjRjU4S2tIZWNkZzNkeXMwdV92YW5Bd2I3T2xvdWs1OWt1LTN5NENuWklZbUhIWW1KM3BpNDREaFlnN0owRWxlM1FESmNmS0hOZWxZRFY2N0FhWk1YNlBMYzNQT2NUMDNTMllBLU9Da2NYQ3lOdm5PQ2RZX2JfWGpEbnVjYmhyOFlvOTN0UnhheENSdFhGZU9DYUtiM2dOb2hV?oc=5",
+   "image": null,
+   "published": "2026-12-08T13:56:15+00:00",
+   "glossary": [
+    {
+     "word": "waarschuwen",
+     "forms": [
+      "waarschuwen"
+     ],
+     "lemma": "waarschuwen",
+     "pos": "verb",
+     "en": "to warn",
+     "example_nl": "De politie wil mensen waarschuwen voor zakkenrollers in het centrum.",
+     "example_en": "The police want to warn people about pickpockets in the city center.",
+     "grammar": "Regular verb: waarschuwde, gewaarschuwd. Usually combined with the preposition 'voor'."
+    },
+    {
+     "word": "aankoop",
+     "forms": [
+      "aankoop"
+     ],
+     "lemma": "de aankoop",
+     "pos": "noun",
+     "en": "purchase, acquisition",
+     "example_nl": "Hij is erg blij met de aankoop van zijn nieuwe woning.",
+     "example_en": "He is very happy with the purchase of his new home.",
+     "grammar": "De-word. Plural: de aankopen. Derived from the verb 'aankopen'."
+    },
+    {
+     "word": "gevechtsvliegtuigen",
+     "forms": [
+      "gevechtsvliegtuigen"
+     ],
+     "lemma": "het gevechtsvliegtuig",
+     "pos": "noun",
+     "en": "fighter jet, combat aircraft",
+     "example_nl": "Het leger koopt meerdere nieuwe gevechtsvliegtuigen.",
+     "example_en": "The army is buying several new fighter jets.",
+     "grammar": "Het-word. Plural: de gevechtsvliegtuigen. Compound noun of 'gevecht' and 'vliegtuig'."
+    },
+    {
+     "word": "macht",
+     "forms": [
+      "macht"
+     ],
+     "lemma": "de macht",
+     "pos": "noun",
+     "en": "power, control",
+     "example_nl": "De president heeft veel macht in het land.",
+     "example_en": "The president has a lot of power in the country.",
+     "grammar": "De-word. Plural: de machten. Abstract noun."
+    },
+    {
+     "word": "verminderen",
+     "forms": [
+      "verminderen"
+     ],
+     "lemma": "verminderen",
+     "pos": "verb",
+     "en": "to reduce, to lessen",
+     "example_nl": "De overheid wil de kosten voor de zorg verminderen.",
+     "example_en": "The government wants to reduce healthcare costs.",
+     "grammar": "Regular verb: verminderde, verminderd. Can be used with or without a direct object."
+    }
+   ]
+  },
+  {
+   "id": "a331631ae4",
+   "category": "tr",
+   "source_id": "google_tr",
+   "source": "Google Nieuws (Turkije)",
+   "lean": "gemengd",
+   "importance": 3,
+   "title": "Turkije en Marokko werken samen rond Europese industriewet",
+   "text": "Turkije en Marokko hebben afgesproken om samen te werken rond een nieuwe Europese industriewet. Dat meldt de krant Daily Sabah. De twee landen willen hun plannen goed op elkaar afstemmen. Ze doen dit om hun economische positie in de handel te beschermen. Europa is voor zowel Turkije als Marokko namelijk een heel belangrijke handelspartner.",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzZhem8zR2NhaU1ieUFPMnNwSWFaS2k0NXBZWDNuR3NncGJZdERJVGJpWTJpeHdIVEFMQ0t3dzN1RkN3RU5LcF9UMV9ob3F5U2FqUnh3RGpxWEJ4U19rbldLMlh6OXZQQW9WdU5rSzlxcWs3UlhBdXJfNm5sZENxVUNscEQzZXdJSFV6Q1llQkUxZnZaS3hGdnlMU2F6U29FUFZV0gGoAUFVX3lxTE83bEVma2F3ejAyTW5Ncko2X05KQnBHd1luY01VbnJHYnlyS2xJVjlTWDh6RWRsa2x6Z1BMMy1Bd0E5OVBkOXBvWDR5N3BvSWpzSUd0aTNJNE1fVjQ3bjY0eWdRRllldU1pLWsyeVZUbTZ0U1djb2I3elZDbVVoU2UteWNmQjhiN2tTVGxJQlZRME40S0JzVTNESG9WS2xCdGJOMmRrZllyVA?oc=5",
+   "image": null,
+   "published": "2026-12-08T13:09:06+00:00",
+   "glossary": [
+    {
+     "word": "afgesproken",
+     "forms": [
+      "afgesproken"
+     ],
+     "lemma": "afspreken",
+     "pos": "verb",
+     "en": "agreed, arranged",
+     "example_nl": "We hebben afgesproken om morgen om acht uur te bellen.",
+     "example_en": "We agreed to call tomorrow at eight o'clock.",
+     "grammar": "Irregular separable verb: sprak af, afgesproken. Present tense: ik spreek af."
+    },
+    {
+     "word": "industriewet",
+     "forms": [
+      "industriewet"
+     ],
+     "lemma": "de industriewet",
+     "pos": "noun",
+     "en": "industrial bill, industrial law",
+     "example_nl": "Het parlement stemt deze week over de nieuwe industriewet.",
+     "example_en": "Parliament is voting on the new industrial bill this week.",
+     "grammar": "De-word. Plural: de industriewetten. Compound noun of 'industrie' and 'wet'."
+    },
+    {
+     "word": "afstemmen",
+     "forms": [
+      "afstemmen"
+     ],
+     "lemma": "afstemmen",
+     "pos": "verb",
+     "en": "to coordinate, to align",
+     "example_nl": "De twee ministers gaan hun plannen morgen afstemmen.",
+     "example_en": "The two ministers will align their plans tomorrow.",
+     "grammar": "Regular separable verb: stemde af, afgestemd. Often used with 'op'."
+    },
+    {
+     "word": "positie",
+     "forms": [
+      "positie"
+     ],
+     "lemma": "de positie",
+     "pos": "noun",
+     "en": "position, standing",
+     "example_nl": "Het bedrijf wil zijn positie op de markt versterken.",
+     "example_en": "The company wants to strengthen its position in the market.",
+     "grammar": "De-word. Plural: de posities."
+    },
+    {
+     "word": "handelspartner",
+     "forms": [
+      "handelspartner"
+     ],
+     "lemma": "de handelspartner",
+     "pos": "noun",
+     "en": "trading partner",
+     "example_nl": "Duitsland is een belangrijke handelspartner van Nederland.",
+     "example_en": "Germany is an important trading partner of the Netherlands.",
+     "grammar": "De-word. Plural: de handelspartners. Compound noun of 'handel' and 'partner'."
+    }
+   ]
+  },
+  {
+   "id": "5898485101",
+   "category": "sport",
+   "source_id": "nos_sport",
+   "source": "NOS Sport",
+   "lean": "publieke omroep",
+   "importance": 3,
+   "title": "Genomineerden Sportman en Sportvrouw van het Jaar bekend",
+   "text": "De kandidaten voor Sportvrouw en Sportman van het Jaar 2026 zijn bekendgemaakt. Bij de vrouwen zijn schaatssters Femke Kok en Jutta Leerdam, shorttrackster Xandra Velzeboer en wielrenster Demi Vollering genomineerd. Bij de mannen maken schaatser Jorrit Bergsma, baanwielrenner Harrie Lavreysen en shorttracker Jens van 't Wout kans. Ook voor de beste coach en de beste sportploeg zijn er nominaties. Op woensdag 16 december worden alle prijzen uitgereikt.",
+   "url": "https://nos.nl/l/2642529",
+   "image": "https://images.cdn.nos.nl/6/E/p/s/D/4/Y3hiWPwfwR639N4d4ty41dvTSjMZrFbuDs6rTdK/0x0x1920x1080-1024x576.webp",
+   "published": "2026-12-06T09:00:03+00:00",
+   "glossary": [
+    {
+     "word": "bekendgemaakt",
+     "forms": [
+      "bekendgemaakt"
+     ],
+     "lemma": "bekendmaken",
+     "pos": "verb",
+     "en": "announced / made public",
+     "example_nl": "De uitslag van het examen wordt morgen bekendgemaakt.",
+     "example_en": "The result of the exam will be announced tomorrow.",
+     "grammar": "Separable verb (maakt bekend). Past participle: bekendgemaakt."
+    },
+    {
+     "word": "genomineerd",
+     "forms": [
+      "genomineerd"
+     ],
+     "lemma": "nomineren",
+     "pos": "verb",
+     "en": "nominated",
+     "example_nl": "Drie acteurs zijn genomineerd voor de grote prijs.",
+     "example_en": "Three actors have been nominated for the big prize.",
+     "grammar": "Regular verb. Past participle: genomineerd."
+    },
+    {
+     "word": "baanwielrenner",
+     "forms": [
+      "baanwielrenner"
+     ],
+     "lemma": "de baanwielrenner",
+     "pos": "noun",
+     "en": "track cyclist",
+     "example_nl": "De baanwielrenner traint elke dag op de wielerbaan.",
+     "example_en": "The track cyclist trains every day on the velodrome.",
+     "grammar": "de-word. Plural: baanwielrenners."
+    },
+    {
+     "word": "nominaties",
+     "forms": [
+      "nominaties"
+     ],
+     "lemma": "de nominatie",
+     "pos": "noun",
+     "en": "nominations",
+     "example_nl": "De film heeft vijf nominaties gekregen.",
+     "example_en": "The movie has received five nominations.",
+     "grammar": "de-word. Plural: nominaties."
+    },
+    {
+     "word": "uitgereikt",
+     "forms": [
+      "uitgereikt"
+     ],
+     "lemma": "uitreiken",
+     "pos": "verb",
+     "en": "handed out / awarded",
+     "example_nl": "De diploma's worden aan het einde van het jaar uitgereikt.",
+     "example_en": "The diplomas will be handed out at the end of the year.",
+     "grammar": "Separable verb (reikt uit). Past participle: uitgereikt."
+    }
+   ]
+  },
+  {
+   "id": "6326ea105e",
+   "category": "sport",
+   "source_id": "nos_sport",
+   "source": "NOS Sport",
+   "lean": "publieke omroep",
+   "importance": 3,
+   "title": "Voetbalwedstrijd ADO Den Haag tegen Excelsior afgelast",
+   "text": "De voetbalwedstrijd tussen ADO Den Haag en Excelsior gaat niet door. Bij de selectie van Excelsior zijn te veel spelers ziek geworden. Het is nog niet duidelijk wat de oorzaak van de ziekte is. De voetbalbond KNVB gaat later beslissen wanneer de wedstrijd wordt ingehaald. Afgelopen week speelde Excelsior nog wel in de beker, waarin de club na strafschoppen verloor van Willem II.",
+   "url": "https://nos.nl/l/2642548",
+   "image": "https://images.cdn.nos.nl/8/9/Z/A/4/W/oYSi2SFzk1tqDAcW9pBT2Ad6qdcqS3oEUK2aLXY/224x458x3312x1863-1024x576.webp",
+   "published": "2026-12-06T11:38:47+00:00",
+   "glossary": [
+    {
+     "word": "afgelast",
+     "forms": [
+      "afgelast"
+     ],
+     "lemma": "afgelasten",
+     "pos": "verb",
+     "en": "cancelled",
+     "example_nl": "De markt is afgelast vanwege de hevige storm.",
+     "example_en": "The market was cancelled because of the heavy storm.",
+     "grammar": "Separable verb (gelast af). Past participle: afgelast."
+    },
+    {
+     "word": "selectie",
+     "forms": [
+      "selectie"
+     ],
+     "lemma": "de selectie",
+     "pos": "noun",
+     "en": "squad / selection",
+     "example_nl": "De trainer kiest de beste spelers voor de selectie.",
+     "example_en": "The coach chooses the best players for the squad.",
+     "grammar": "de-word. Plural: selecties."
+    },
+    {
+     "word": "oorzaak",
+     "forms": [
+      "oorzaak"
+     ],
+     "lemma": "de oorzaak",
+     "pos": "noun",
+     "en": "cause / reason",
+     "example_nl": "De politie zoekt naar de oorzaak van het ongeluk.",
+     "example_en": "The police are looking for the cause of the accident.",
+     "grammar": "de-word. Plural: oorzaken."
+    },
+    {
+     "word": "beslissen",
+     "forms": [
+      "beslissen"
+     ],
+     "lemma": "beslissen",
+     "pos": "verb",
+     "en": "to decide",
+     "example_nl": "We moeten snel beslissen waar we naartoe gaan.",
+     "example_en": "We need to decide quickly where we are going.",
+     "grammar": "Regular verb. Past tense: besliste, beslisten."
+    },
+    {
+     "word": "ingehaald",
+     "forms": [
+      "ingehaald"
+     ],
+     "lemma": "inhalen",
+     "pos": "verb",
+     "en": "caught up / rescheduled",
+     "example_nl": "De gemiste les wordt volgende week ingehaald.",
+     "example_en": "The missed lesson will be made up next week.",
+     "grammar": "Separable verb (haalt in). Past participle: ingehaald."
+    }
+   ]
+  },
+  {
+   "id": "1a78d39fd8",
+   "category": "sport",
+   "source_id": "nu_sport",
+   "source": "NU.nl Sport",
+   "lean": "midden",
+   "importance": 4,
+   "title": "Goud voor Nederlandse shorttrackers op wereldbeker in Peking",
+   "text": "De Nederlandse shorttrackers hebben opnieuw goed gepresteerd tijdens de wereldbeker in Peking. Jens van 't Wout won de gouden medaille op de 1.000 meter. Hij blijft dit seizoen onverslaanbaar op die afstand. Ook Xandra Velzeboer was succesvol en pakte het goud op de 500 meter. Met deze overwinningen sluiten de Nederlanders het weekend in China succesvol af.",
+   "url": "https://www.nu.nl/sport-overig/6418939/van-t-wout-en-velzeboer-blijven-oppermachtig-twee-keer-goud-op-slotdag-peking.html",
+   "image": "https://images.nu.nl/m/gpaxe0uantq6_sqr256/711/0/3399/3399/van-t-wout-en-velzeboer-blijven-oppermachtig-twee-keer-goud-op-slotdag-peking.jpg",
+   "published": "2026-12-06T09:00:39+00:00",
+   "glossary": [
+    {
+     "word": "gepresteerd",
+     "forms": [
+      "gepresteerd"
+     ],
+     "lemma": "presteren",
+     "pos": "verb",
+     "en": "performed",
+     "example_nl": "De sporter heeft heel goed gepresteerd op de Spelen.",
+     "example_en": "The athlete performed very well at the Games.",
+     "grammar": "Regular verb. Past participle: gepresteerd."
+    },
+    {
+     "word": "onverslaanbaar",
+     "forms": [
+      "onverslaanbaar"
+     ],
+     "lemma": "onverslaanbaar",
+     "pos": "adj",
+     "en": "unbeatable",
+     "example_nl": "Het team leek dit seizoen onverslaanbaar.",
+     "example_en": "The team seemed unbeatable this season.",
+     "grammar": "Adjective. Used as predicate or attribute (onverslaanbare)."
+    },
+    {
+     "word": "afstand",
+     "forms": [
+      "afstand"
+     ],
+     "lemma": "de afstand",
+     "pos": "noun",
+     "en": "distance",
+     "example_nl": "De marathon is een lange afstand om te rennen.",
+     "example_en": "The marathon is a long distance to run.",
+     "grammar": "de-word. Plural: afstanden."
+    },
+    {
+     "word": "overwinningen",
+     "forms": [
+      "overwinningen"
+     ],
+     "lemma": "de overwinning",
+     "pos": "noun",
+     "en": "victories / wins",
+     "example_nl": "Na drie overwinningen staat de club bovenaan.",
+     "example_en": "After three victories, the club is at the top.",
+     "grammar": "de-word. Plural: overwinningen."
+    },
+    {
+     "word": "afsluiten",
+     "forms": [
+      "afsluiten"
+     ],
+     "lemma": "afsluiten",
+     "pos": "verb",
+     "en": "to conclude / close",
+     "example_nl": "We willen het jaar feestelijk afsluiten.",
+     "example_en": "We want to conclude the year with a celebration.",
+     "grammar": "Separable verb (sluit af). Past participle: afgesloten."
+    }
+   ]
+  },
+  {
+   "id": "87b8df5201",
+   "category": "sport",
+   "source_id": "nu_sport",
+   "source": "NU.nl Sport",
+   "lean": "midden",
+   "importance": 4,
+   "title": "Oranjevrouwen plaatsen zich voor het WK 2027 in Brazilië",
+   "text": "Het Nederlandse vrouwenvoetbalelftal heeft zich geplaatst voor het WK van volgend jaar in Brazilië. De Oranjevrouwen deden dat zaterdag zonder grote problemen. Bondscoach Arjan Veurink kijkt nu vooruit naar het toernooi. Hij moet richting het toernooi in Zuid-Amerika nog wel belangrijke keuzes maken over de opstelling. Ook moet hij mogelijk moeilijke beslissingen nemen over een paar ervaren speelsters.",
+   "url": "https://www.nu.nl/voetbal/6418930/aanvoerder-janssen-gepasseerd-veurink-wacht-meer-dilemmas-richting-wk.html",
+   "image": "https://images.nu.nl/m/00rxr78acdp9_sqr256/283/0/4000/4000/aanvoerder-janssen-gepasseerd-veurink-wacht-meer-dilemmas-richting-wk.jpg",
+   "published": "2026-12-06T09:37:04+00:00",
+   "glossary": [
+    {
+     "word": "geplaatst",
+     "forms": [
+      "geplaatst"
+     ],
+     "lemma": "plaatsen",
+     "pos": "verb",
+     "en": "qualified / placed",
+     "example_nl": "Het team heeft zich geplaatst voor de finale.",
+     "example_en": "The team has qualified for the final.",
+     "grammar": "Reflexive verb (zich plaatsen). Past participle: geplaatst."
+    },
+    {
+     "word": "bondscoach",
+     "forms": [
+      "bondscoach"
+     ],
+     "lemma": "de bondscoach",
+     "pos": "noun",
+     "en": "national team coach",
+     "example_nl": "De bondscoach koos twintig spelers voor de wedstrijd.",
+     "example_en": "The national coach chose twenty players for the match.",
+     "grammar": "de-word. Plural: bondscoaches."
+    },
+    {
+     "word": "toernooi",
+     "forms": [
+      "toernooi"
+     ],
+     "lemma": "het toernooi",
+     "pos": "noun",
+     "en": "tournament",
+     "example_nl": "Het toernooi begint volgende week in Frankrijk.",
+     "example_en": "The tournament starts next week in France.",
+     "grammar": "het-word. Plural: toernooien."
+    },
+    {
+     "word": "opstelling",
+     "forms": [
+      "opstelling"
+     ],
+     "lemma": "de opstelling",
+     "pos": "noun",
+     "en": "line-up / formation",
+     "example_nl": "De trainer verandert de opstelling voor de finale.",
+     "example_en": "The coach changes the line-up for the final.",
+     "grammar": "de-word. Plural: opstellingen."
+    },
+    {
+     "word": "ervaren",
+     "forms": [
+      "ervaren"
+     ],
+     "lemma": "ervaren",
+     "pos": "adj",
+     "en": "experienced",
+     "example_nl": "Zij is een ervaren dokter in het ziekenhuis.",
+     "example_en": "She is an experienced doctor at the hospital.",
+     "grammar": "Adjective. Used as attribute or predicate."
+    }
+   ]
+  },
+  {
+   "id": "178b70c5b5",
+   "category": "sport",
+   "source_id": "google_spor",
+   "source": "Google Nieuws (Turkse sport)",
+   "lean": "gemengd",
+   "importance": 4,
+   "title": "Turkse zwemmer Emre Sakçı wordt wereldkampioen in Peking",
+   "text": "De Turkse zwemmer Emre Sakçı heeft een historische prestatie geleverd op de WK kortebaan in Peking. De 29-jarige zwemmer won het goud op de 50 meter schoolslag. Het is de eerste gouden medaille voor Turkije ooit op een wereldkampioenschap zwemmen. Sakçı heeft al sinds 2021 het wereldrecord op zijn naam staan. Eerder deze week won hij op dit toernooi al een zilveren medaille.",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzdIeUYzTkJxQ0tSN2RrZTFVMWRQYXVYWDFuR3dFUGxxWWhLdHEza1lTYnI5azdHNlNwUHY2TWprV3dGenhBSHFxQURLcE9HRGY0VDAyYnlGSElqRkZSclNUOS1RdG5CMHZ0UVI5cTlWWnRGOFhQSDdaWkNSRlcxOWxyd2g0NmRJT01HN2Eydkwxczlnc3RCX1Yxakk2VVNKZGxWYl93TEpZMmEzS3g5dA?oc=5",
+   "image": null,
+   "published": "2026-12-06T11:30:11+00:00",
+   "glossary": [
+    {
+     "word": "historische",
+     "forms": [
+      "historische"
+     ],
+     "lemma": "historisch",
+     "pos": "adj",
+     "en": "historic",
+     "example_nl": "Dat was een historische dag voor het hele land.",
+     "example_en": "That was a historic day for the whole country.",
+     "grammar": "Adjective. Inflected form: historische."
+    },
+    {
+     "word": "prestatie",
+     "forms": [
+      "prestatie"
+     ],
+     "lemma": "de prestatie",
+     "pos": "noun",
+     "en": "achievement / performance",
+     "example_nl": "Het behalen van het diploma is een geweldige prestatie.",
+     "example_en": "Getting the diploma is a great achievement.",
+     "grammar": "de-word. Plural: prestaties."
+    },
+    {
+     "word": "schoolslag",
+     "forms": [
+      "schoolslag"
+     ],
+     "lemma": "de schoolslag",
+     "pos": "noun",
+     "en": "breaststroke",
+     "example_nl": "Hij zwemt de schoolslag sneller dan de borstcrawl.",
+     "example_en": "He swims the breaststroke faster than the front crawl.",
+     "grammar": "de-word. No common plural."
+    },
+    {
+     "word": "wereldkampioenschap",
+     "forms": [
+      "wereldkampioenschap"
+     ],
+     "lemma": "het wereldkampioenschap",
+     "pos": "noun",
+     "en": "world championship",
+     "example_nl": "Het wereldkampioenschap vindt elke vier jaar plaats.",
+     "example_en": "The world championship takes place every four years.",
+     "grammar": "het-word. Plural: wereldkampioenschappen."
+    },
+    {
+     "word": "wereldrecord",
+     "forms": [
+      "wereldrecord"
+     ],
+     "lemma": "het wereldrecord",
+     "pos": "noun",
+     "en": "world record",
+     "example_nl": "De loper verbrak het wereldrecord op de marathon.",
+     "example_en": "The runner broke the world record in the marathon.",
+     "grammar": "het-word. Plural: wereldrecords."
+    }
+   ]
+  },
+  {
+   "id": "ce606dc2f7",
+   "category": "sport",
+   "source_id": "google_spor",
+   "source": "Google Nieuws (Turkse sport)",
+   "lean": "gemengd",
+   "importance": 3,
+   "title": "Turkije kent indeling voor kwalificatie van EK 2028",
+   "text": "De indeling voor de kwalificatiewedstrijden voor het EK voetbal 2028 is binnenkort bekend. Het Turkse nationale elftal is geplaatst in de tweede pot voor de loting. Dat betekent dat Turkije bij een land uit pot één kan worden ingedeeld. De supporters van de nationale ploeg wachten gespannen af tegen welke tegenstanders hun land moet spelen.",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM1dUY0NSSDlFLUtycWFsVWg3QXcwZXZJRV84Um4tbXJnejA5SWxnbWZ1Vm1CQlRXMjM3QUZtTlBKbVBiUVlZS0RUR1ZjRzVFa0NfY1JyeHJRV1R1eWdfZmFSSzAzREtFZ0pLMFpNTWhIdk5IbWpNWjhCUWhGY0xILWJrVno3bG1FTl9JUF9sMUNGVG1XZXJQbFVaY2FjdXVyLUlmS1lYbnk3Zw?oc=5",
+   "image": null,
+   "published": "2026-12-06T11:38:43+00:00",
+   "glossary": [
+    {
+     "word": "indeling",
+     "forms": [
+      "indeling"
+     ],
+     "lemma": "de indeling",
+     "pos": "noun",
+     "en": "division / group arrangement",
+     "example_nl": "De indeling van de klassen verandert volgend schooljaar.",
+     "example_en": "The arrangement of the classes changes next school year.",
+     "grammar": "de-word. Plural: indelingen."
+    },
+    {
+     "word": "kwalificatie",
+     "forms": [
+      "kwalificatie"
+     ],
+     "lemma": "de kwalificatie",
+     "pos": "noun",
+     "en": "qualification",
+     "example_nl": "De kwalificatie voor de Champions League is begonnen.",
+     "example_en": "The qualification for the Champions League has started.",
+     "grammar": "de-word. Plural: kwalificaties."
+    },
+    {
+     "word": "loting",
+     "forms": [
+      "loting"
+     ],
+     "lemma": "de loting",
+     "pos": "noun",
+     "en": "draw / lot",
+     "example_nl": "Morgen vindt de loting voor het toernooi plaats.",
+     "example_en": "Tomorrow the draw for the tournament takes place.",
+     "grammar": "de-word. Plural: lotingen."
+    },
+    {
+     "word": "supporters",
+     "forms": [
+      "supporters"
+     ],
+     "lemma": "de supporter",
+     "pos": "noun",
+     "en": "supporters / fans",
+     "example_nl": "De supporters zongen tijdens de hele wedstrijd.",
+     "example_en": "The supporters sang during the entire match.",
+     "grammar": "de-word. Plural: supporters."
+    },
+    {
+     "word": "tegenstanders",
+     "forms": [
+      "tegenstanders"
+     ],
+     "lemma": "de tegenstander",
+     "pos": "noun",
+     "en": "opponents",
+     "example_nl": "Onze tegenstanders speelden heel sterk.",
+     "example_en": "Our opponents played very strongly.",
+     "grammar": "de-word. Plural: tegenstanders."
+    }
+   ]
+  },
+  {
+   "id": "1d1f852008",
+   "category": "sport",
+   "source_id": "bbc_football",
+   "source": "BBC Sport Football",
+   "lean": "internationaal",
+   "importance": 3,
+   "title": "Overzicht van geplaatste landen voor het WK vrouwenvoetbal 2027",
+   "text": "Het vrouwenvoetbaltoernooi om het WK van 2027 vindt plaats in Brazilië. Inmiddels is duidelijk welke landen zich al voor dit grote toernooi hebben geplaatst. De voorbereidingen voor het wereldkampioenschap zijn in volle gang. Verschillende grote elftallen hebben hun ticket voor het toernooi al binnen. De komende tijd spelen andere landen nog kwalificatiewedstrijden om een van de laatste plekken te veroveren.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2300/live/aa4095e0-f0f1-11f1-a065-f15d1b0c867b.jpg",
+   "published": "2026-12-06T09:32:50+00:00",
+   "glossary": [
+    {
+     "word": "vindt plaats",
+     "forms": [
+      "vindt plaats"
+     ],
+     "lemma": "plaatsvinden",
+     "pos": "verb",
+     "en": "takes place",
+     "example_nl": "Het feest vindt plaats in het park.",
+     "example_en": "The party takes place in the park.",
+     "grammar": "Separable verb (vindt plaats). Past tense: vond plaats."
+    },
+    {
+     "word": "inmiddels",
+     "forms": [
+      "inmiddels"
+     ],
+     "lemma": "inmiddels",
+     "pos": "adv",
+     "en": "meanwhile / by now",
+     "example_nl": "Het is inmiddels donker geworden buiten.",
+     "example_en": "It has by now become dark outside.",
+     "grammar": "Adverb."
+    },
+    {
+     "word": "voorbereidingen",
+     "forms": [
+      "voorbereidingen"
+     ],
+     "lemma": "de voorbereiding",
+     "pos": "noun",
+     "en": "preparations",
+     "example_nl": "De voorbereidingen voor het feest duren twee weken.",
+     "example_en": "The preparations for the party take two weeks.",
+     "grammar": "de-word. Plural: voorbereidingen."
+    },
+    {
+     "word": "kwalificatiewedstrijden",
+     "forms": [
+      "kwalificatiewedstrijden"
+     ],
+     "lemma": "de kwalificatiewedstrijd",
+     "pos": "noun",
+     "en": "qualifying matches",
+     "example_nl": "De kwalificatiewedstrijden zijn erg spannend.",
+     "example_en": "The qualifying matches are very exciting.",
+     "grammar": "de-word. Plural: kwalificatiewedstrijden."
+    },
+    {
+     "word": "veroveren",
+     "forms": [
+      "veroveren"
+     ],
+     "lemma": "veroveren",
+     "pos": "verb",
+     "en": "to win / capture",
+     "example_nl": "Het team wil de eerste plaats veroveren.",
+     "example_en": "The team wants to capture first place.",
+     "grammar": "Regular verb. Past participle: veroverd."
+    }
+   ]
+  },
+  {
+   "id": "95f8de5dbd",
+   "category": "sport",
+   "source_id": "bbc_football",
+   "source": "BBC Sport Football",
+   "lean": "internationaal",
+   "importance": 2,
+   "title": "Wales mist het WK vrouwenvoetbal na grote nederlaag",
+   "text": "Het vrouwenelftal van Wales gaat niet naar het WK voetbal in Brazilië. Het team verloor in de beslissende wedstrijd ruim van Noorwegen. Twee jaar geleden boekte de ploeg nog een historisch succes in Dublin, maar nu heerst er grote teleurstelling. Door de zware nederlaag moet Wales toekijken hoe andere landen het feest vieren op het WK.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fc2/live/41064ce0-f147-11f1-8083-ab8aa3acf894.jpg",
+   "published": "2026-12-06T08:22:02+00:00",
+   "glossary": [
+    {
+     "word": "beslissende",
+     "forms": [
+      "beslissende"
+     ],
+     "lemma": "beslissend",
+     "pos": "adj",
+     "en": "decisive",
+     "example_nl": "Dit is het beslissende moment van de wedstrijd.",
+     "example_en": "This is the decisive moment of the match.",
+     "grammar": "Adjective. Inflected form: beslissende."
+    },
+    {
+     "word": "ruim",
+     "forms": [
+      "ruim"
+     ],
+     "lemma": "ruim",
+     "pos": "adv",
+     "en": "by a wide margin / comfortably",
+     "example_nl": "Zij hebben de wedstrijd ruim gewonnen.",
+     "example_en": "They won the match by a wide margin.",
+     "grammar": "Adverb / Adjective."
+    },
+    {
+     "word": "boekte",
+     "forms": [
+      "boekte"
+     ],
+     "lemma": "boeken",
+     "pos": "verb",
+     "en": "achieved / booked",
+     "example_nl": "De ploeg boekte gisteren een mooi resultaat.",
+     "example_en": "The team achieved a nice result yesterday.",
+     "grammar": "Regular verb. Past tense: boekte, boekten."
+    },
+    {
+     "word": "teleurstelling",
+     "forms": [
+      "teleurstelling"
+     ],
+     "lemma": "de teleurstelling",
+     "pos": "noun",
+     "en": "disappointment",
+     "example_nl": "Het verlies was een grote teleurstelling voor het team.",
+     "example_en": "The loss was a big disappointment for the team.",
+     "grammar": "de-word. Plural: teleurstellingen."
+    },
+    {
+     "word": "nederlaag",
+     "forms": [
+      "nederlaag"
+     ],
+     "lemma": "de nederlaag",
+     "pos": "noun",
+     "en": "defeat",
+     "example_nl": "Na de nederlaag was de trainer erg bedroefd.",
+     "example_en": "After the defeat, the coach was very sad.",
+     "grammar": "de-word. Plural: nederlagen."
+    }
+   ]
+  },
+  {
+   "id": "5d9e76bb6a",
+   "category": "sport",
+   "source_id": "guardian_football",
+   "source": "The Guardian Football",
+   "lean": "internationaal",
+   "importance": 3,
+   "title": "Engeland plaatst zich voor WK vrouwenvoetbal onder Sarina Wiegman",
+   "text": "Het Engelse vrouwenvoetbalteam heeft zich geplaatst voor het WK voetbal in Brazilië. Het team staat onder leiding van de Nederlandse bondscoach Sarina Wiegman. Engeland won over twee wedstrijden met 7-0 van Oekraïne. Tijdens de laatste wedstrijd vierde speelster Lucy Bronze haar 150e wedstrijd voor het nationale team. Ook het team van Ierland kwalificeerde zich voor het toernooi. Zij wonnen hun beslissende wedstrijd in een uitverkocht stadion in Dublin.",
+   "url": "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly",
+   "image": "https://i.guim.co.uk/img/media/1383c71cc37295672b5f37ea3027a1ff3669948b/0_1330_3613_2890/master/3613.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5d029ab239f2cd3d8aa3dcccec48d103",
+   "published": "2026-12-08T10:58:16+00:00",
+   "glossary": [
+    {
+     "word": "geplaatst",
+     "forms": [
+      "geplaatst"
+     ],
+     "lemma": "zich plaatsen",
+     "pos": "verb",
+     "en": "to qualify",
+     "example_nl": "Het team heeft zich geplaatst voor de finale.",
+     "example_en": "The team has qualified for the final.",
+     "grammar": "Reflexive verb with 'zich'. Past participle form of 'plaatsen'."
+    },
+    {
+     "word": "bondscoach",
+     "forms": [
+      "bondscoach"
+     ],
+     "lemma": "de bondscoach",
+     "pos": "noun",
+     "en": "national team coach",
+     "example_nl": "De bondscoach koos de beste spelers voor het toernooi.",
+     "example_en": "The national coach chose the best players for the tournament.",
+     "grammar": "De-word. Plural: de bondscoaches."
+    },
+    {
+     "word": "vierde",
+     "forms": [
+      "vierde"
+     ],
+     "lemma": "vieren",
+     "pos": "verb",
+     "en": "celebrated",
+     "example_nl": "Zij vierde haar verjaardag met haar hele familie.",
+     "example_en": "She celebrated her birthday with her whole family.",
+     "grammar": "Regular verb. Past tense singular: vierde, plural: vierden."
+    },
+    {
+     "word": "kwalificeerde",
+     "forms": [
+      "kwalificeerde"
+     ],
+     "lemma": "zich kwalificeren",
+     "pos": "verb",
+     "en": "qualified",
+     "example_nl": "Duitsland kwalificeerde zich gemakkelijk voor de volgende ronde.",
+     "example_en": "Germany qualified easily for the next round.",
+     "grammar": "Reflexive verb with 'zich'. Regular past tense: kwalificeerde."
+    },
+    {
+     "word": "beslissende",
+     "forms": [
+      "beslissende"
+     ],
+     "lemma": "beslissend",
+     "pos": "adjective",
+     "en": "decisive",
+     "example_nl": "Hij scoorde het beslissende doelpunt in de laatste minuut.",
+     "example_en": "He scored the decisive goal in the last minute.",
+     "grammar": "Adjective inflected with -e before a noun."
+    },
+    {
+     "word": "uitverkocht",
+     "forms": [
+      "uitverkocht"
+     ],
+     "lemma": "uitverkocht",
+     "pos": "adjective",
+     "en": "sold-out",
+     "example_nl": "Het concert in Amsterdam was helemaal uitverkocht.",
+     "example_en": "The concert in Amsterdam was completely sold out.",
+     "grammar": "Adjective used here as predicate, uninflected."
+    }
+   ]
+  },
+  {
+   "id": "d82712cd11",
+   "category": "sport",
+   "source_id": "guardian_football",
+   "source": "The Guardian Football",
+   "lean": "internationaal",
+   "importance": 3,
+   "title": "Lionel Messi blijft in 2027 bij Inter Miami",
+   "text": "Lionel Messi blijft in 2027 voetbal spelen voor de Amerikaanse club Inter Miami. Dat vertelde de beroemde voetballer aan tv-zender ESPN. Er waren geruchten dat Messi begin volgend jaar zou terugkeren naar Argentinië. Messi ontkent die geruchten nu. Hij gaat meespelen in een kort seizoen van de Major League Soccer. Dit korte seizoen begint op 19 februari en eindigt in mei.",
+   "url": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
+   "image": "https://i.guim.co.uk/img/media/52ff64c4da172783b92297c1f749200ba9b394d7/350_0_3500_2800/master/3500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=03be2d62adc019da5e8494efbe23215f",
+   "published": "2026-12-08T11:50:54+00:00",
+   "glossary": [
+    {
+     "word": "beroemde",
+     "forms": [
+      "beroemde"
+     ],
+     "lemma": "beroemd",
+     "pos": "adjective",
+     "en": "famous",
+     "example_nl": "De beroemde zanger gaf een groot optreden.",
+     "example_en": "The famous singer gave a big performance.",
+     "grammar": "Adjective inflected with -e before a noun."
+    },
+    {
+     "word": "geruchten",
+     "forms": [
+      "geruchten"
+     ],
+     "lemma": "het gerucht",
+     "pos": "noun",
+     "en": "rumours",
+     "example_nl": "Er zijn geruchten over een nieuwe trainer bij de club.",
+     "example_en": "There are rumours about a new coach at the club.",
+     "grammar": "Het-word. Plural: de geruchten."
+    },
+    {
+     "word": "terugkeren",
+     "forms": [
+      "terugkeren"
+     ],
+     "lemma": "terugkeren",
+     "pos": "verb",
+     "en": "to return",
+     "example_nl": "De speler wil na dit jaar terugkeren naar zijn oude club.",
+     "example_en": "The player wants to return to his old club after this year.",
+     "grammar": "Separable verb: keert terug, keerde terug, is teruggekeerd."
+    },
+    {
+     "word": "ontkent",
+     "forms": [
+      "ontkent"
+     ],
+     "lemma": "ontkennen",
+     "pos": "verb",
+     "en": "denies",
+     "example_nl": "De politicus ontkent dat hij fouten heeft gemaakt.",
+     "example_en": "The politician denies that he made mistakes.",
+     "grammar": "Regular verb. Present tense stem + t: ontkent."
+    },
+    {
+     "word": "seizoen",
+     "forms": [
+      "seizoen"
+     ],
+     "lemma": "het seizoen",
+     "pos": "noun",
+     "en": "season",
+     "example_nl": "Het nieuwe seizoen van de competitie begint volgende maand.",
+     "example_en": "The new season of the league starts next month.",
+     "grammar": "Het-word. Plural: de seizoenen."
+    },
+    {
+     "word": "eindigt",
+     "forms": [
+      "eindigt"
+     ],
+     "lemma": "eindigen",
+     "pos": "verb",
+     "en": "ends",
+     "example_nl": "De wedstrijd eindigt meestal na negentig minuten.",
+     "example_en": "The match usually ends after ninety minutes.",
+     "grammar": "Regular verb. Present tense stem + t: eindigt."
+    }
+   ]
+  }
+ ]
+}
